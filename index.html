@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>States of Reality · 实在之相</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="A bilingual systems-level platform on matter, energy, and quantum states — from solids and plasmas to Bose-Einstein condensates, the Standard Model, neutron-star matter, and the cosmological evolution of reality itself." />
+<meta name="keywords" content="states of matter, quantum, plasma, Bose-Einstein condensate, superconductor, Standard Model, neutron star, dark matter, symmetry breaking, cosmology, 物质相, 量子态, 凝聚态, 标准模型" />
+<meta name="author" content="Gewenbo" />
+<link rel="canonical" href="https://states-of-reality.psyverse.fun/" />
+<link rel="alternate" hreflang="en" href="https://states-of-reality.psyverse.fun/" />
+<link rel="alternate" hreflang="zh-CN" href="https://states-of-reality.psyverse.fun/" />
+<link rel="alternate" hreflang="x-default" href="https://states-of-reality.psyverse.fun/" />
+<meta property="og:title" content="States of Reality" />
+<meta property="og:description" content="A bilingual systems-level atlas of matter, energy, and quantum states — from solids to Bose-Einstein condensates and neutron stars." />
+<meta property="og:url" content="https://states-of-reality.psyverse.fun/" />
+<meta property="og:site_name" content="Psyverse" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="States of Reality" />
+<meta name="twitter:description" content="A bilingual atlas of matter, energy, quantum states, and the structure of the universe." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#050714" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "States of Reality",
+  "alternateName": "实在之相",
+  "description": "A bilingual systems-level platform on matter, energy, and quantum states.",
+  "url": "https://states-of-reality.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+<!-- /SEO · GEO -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><radialGradient id='g' cx='50%25' cy='50%25'><stop offset='0' stop-color='%235fefff'/><stop offset='0.6' stop-color='%23b58cff'/><stop offset='1' stop-color='%23050714'/></radialGradient></defs><rect width='32' height='32' rx='6' fill='%23050714'/><circle cx='16' cy='16' r='8' fill='url(%23g)' opacity='0.95'/><circle cx='16' cy='16' r='13' fill='none' stroke='%235fefff' stroke-width='0.6' stroke-dasharray='2 3' opacity='0.7'/></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+
+<style>
+:root {
+  --bg-0: #050714;
+  --bg-1: #0a0c20;
+  --bg-2: #11142e;
+  --bg-3: #1a1e44;
+  --ink-0: #f4f1ff;
+  --ink-1: #d8d4ee;
+  --ink-2: #908dad;
+  --ink-3: #5a5876;
+  --line: rgba(244, 241, 255, 0.08);
+  --line-strong: rgba(244, 241, 255, 0.18);
+  --cyan: #5fefff;
+  --cyan-soft: #a4f5ff;
+  --magenta: #ff5cd6;
+  --violet: #b58cff;
+  --violet-soft: #d4b8ff;
+  --plasma: #ff8c4d;
+  --photon: #ffeb6e;
+  --field: #6dffb5;
+  --serif: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+  --sans: 'Space Grotesk', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --max: 1280px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 22px;
+}
+body.light {
+  --bg-0: #f1eff6;
+  --bg-1: #e8e4ee;
+  --bg-2: #ddd6e6;
+  --bg-3: #c8bfd4;
+  --ink-0: #14122a;
+  --ink-1: #2c2848;
+  --ink-2: #535170;
+  --ink-3: #8a87a6;
+  --line: rgba(20, 18, 42, 0.12);
+  --line-strong: rgba(20, 18, 42, 0.22);
+  --cyan: #1996a8;
+  --cyan-soft: #1c7c8a;
+  --magenta: #c0379b;
+  --violet: #6a42d8;
+  --violet-soft: #4d32a0;
+  --plasma: #cc5722;
+  --photon: #a07a08;
+  --field: #2a8d62;
+}
+html[lang="zh"] body { font-family: 'Noto Sans SC', var(--sans); }
+html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3, html[lang="zh"] h4, html[lang="zh"] blockquote, html[lang="zh"] .display { font-family: 'Noto Serif SC', var(--serif); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg-0); color: var(--ink-1);
+  font-family: var(--sans); font-size: 16px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.4s, color 0.4s;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+::selection { background: var(--cyan); color: var(--bg-0); }
+
+.bg-field {
+  position: fixed; inset: 0; z-index: -2;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% -10%, rgba(95, 239, 255, 0.10), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 90% 30%, rgba(255, 92, 214, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 60% at 10% 80%, rgba(181, 140, 255, 0.10), transparent 60%);
+}
+body.light .bg-field {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% -10%, rgba(106, 66, 216, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 90% 30%, rgba(192, 55, 155, 0.06), transparent 60%);
+}
+canvas#particles { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.7; }
+body.light canvas#particles { opacity: 0.35; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: linear-gradient(90deg, var(--cyan), var(--violet), var(--magenta));
+  z-index: 100; transition: width 0.1s linear;
+  box-shadow: 0 0 12px rgba(95, 239, 255, 0.5);
+}
+
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  background: color-mix(in srgb, var(--bg-0) 65%, transparent);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: flex; align-items: center; gap: 22px;
+  padding: 14px 24px;
+}
+.brand { display: flex; align-items: center; gap: 12px; font-family: var(--sans); font-weight: 600; font-size: 16px; color: var(--ink-0); letter-spacing: -0.005em; }
+.brand .glyph {
+  width: 30px; height: 30px; border-radius: 50%;
+  position: relative;
+  background: radial-gradient(circle at 35% 35%, var(--cyan-soft), var(--violet) 60%, var(--bg-0) 100%);
+  box-shadow: 0 0 16px rgba(95, 239, 255, 0.4);
+}
+.brand .glyph::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1px dashed var(--cyan); opacity: 0.4; }
+.nav-links { display: flex; gap: 0; flex-wrap: wrap; flex: 1; justify-content: center; font-family: var(--mono); font-size: 11px; }
+.nav-links a {
+  padding: 6px 9px; border-radius: 4px; color: var(--ink-2);
+  letter-spacing: 0.06em; text-transform: uppercase;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-links a:hover { color: var(--cyan); background: color-mix(in srgb, var(--cyan) 8%, transparent); }
+.lang-switch, .theme-switch {
+  display: flex; border: 1px solid var(--line-strong); border-radius: 99px; padding: 3px;
+}
+.lang-switch button, .theme-switch button {
+  background: transparent; border: 0; padding: 5px 10px; border-radius: 99px;
+  color: var(--ink-2); font-size: 11px; font-family: var(--mono); letter-spacing: 0.06em;
+}
+.lang-switch button.active, .theme-switch button.active { background: var(--ink-0); color: var(--bg-0); font-weight: 600; }
+@media (max-width: 1100px) { .nav-links { display: none; } }
+@media (max-width: 540px) { .theme-switch { display: none; } }
+
+section { padding: 110px 24px; position: relative; }
+.wrap { max-width: var(--max); margin: 0 auto; }
+
+.eyebrow {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--cyan); margin-bottom: 16px;
+  display: inline-flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--cyan); display: inline-block; }
+
+.module-tag {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--ink-2); margin-bottom: 14px;
+}
+.module-tag .roman {
+  color: var(--cyan); border: 1px solid var(--cyan); padding: 2px 9px; border-radius: 99px;
+  background: color-mix(in srgb, var(--cyan) 8%, transparent);
+}
+
+.display, h1.display {
+  font-family: var(--sans); font-weight: 300;
+  font-size: clamp(40px, 7vw, 88px); line-height: 1.0; letter-spacing: -0.025em;
+  color: var(--ink-0); margin: 0 0 22px;
+}
+.display em {
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  background: linear-gradient(120deg, var(--cyan), var(--violet) 60%, var(--magenta));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+h2 {
+  font-family: var(--sans); font-weight: 400;
+  font-size: clamp(30px, 4.2vw, 50px); line-height: 1.08; letter-spacing: -0.02em;
+  color: var(--ink-0); margin: 0 0 18px; max-width: 32ch;
+}
+h2 em { font-family: var(--serif); font-style: italic; color: var(--cyan); font-weight: 500; }
+h3 { font-family: var(--sans); font-weight: 500; font-size: 21px; color: var(--ink-0); margin: 0 0 10px; line-height: 1.25; letter-spacing: -0.01em; }
+h4 { font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 8px; }
+p { color: var(--ink-2); margin: 0 0 14px; }
+.lede { font-size: 18px; color: var(--ink-1); max-width: 64ch; line-height: 1.6; }
+
+/* Hero */
+.hero { min-height: 92vh; display: grid; place-items: center; padding: 100px 24px 70px; overflow: hidden; }
+.hero-inner { max-width: 1100px; position: relative; z-index: 2; text-align: center; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 16px; border: 1px solid var(--line-strong); border-radius: 99px;
+  background: color-mix(in srgb, var(--cyan) 5%, transparent); margin-bottom: 26px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--cyan-soft);
+}
+.hero-badge .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); animation: pulse 2.4s infinite; }
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.4); }
+}
+.hero h1 {
+  font-family: var(--sans); font-weight: 300;
+  font-size: clamp(42px, 8vw, 100px); line-height: 0.98; letter-spacing: -0.03em;
+  color: var(--ink-0); margin: 0 0 24px;
+}
+.hero p.subtitle { font-size: 19px; color: var(--ink-2); max-width: 64ch; margin: 0 auto 36px; }
+.cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 13px 24px; border-radius: 4px; font-size: 13px; font-weight: 500;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  transition: transform 0.2s, background 0.2s, border-color 0.2s, color 0.2s;
+  border: 1px solid transparent; font-family: var(--mono);
+}
+.btn-primary { background: var(--ink-0); color: var(--bg-0); }
+.btn-primary:hover { transform: translateY(-2px); background: var(--cyan); color: var(--bg-0); }
+.btn-ghost { border-color: var(--line-strong); color: var(--ink-1); background: transparent; }
+.btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); transform: translateY(-2px); }
+.btn .arrow { transition: transform 0.2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+.divider { height: 1px; max-width: var(--max); margin: 0 auto;
+  background: linear-gradient(90deg, transparent, var(--line-strong), transparent); }
+
+.section-head { max-width: 780px; margin-bottom: 48px; }
+
+/* Thesis */
+.thesis-quote {
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(26px, 3.4vw, 40px); line-height: 1.22; color: var(--ink-0);
+  border-left: 2px solid var(--cyan); padding-left: 26px; margin: 0 0 30px;
+  max-width: 36ch;
+}
+.thesis-row { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; }
+@media (max-width: 900px) { .thesis-row { grid-template-columns: 1fr; gap: 28px; } }
+.thesis-pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 24px; }
+@media (max-width: 600px) { .thesis-pillars { grid-template-columns: 1fr; } }
+.pillar {
+  padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.pillar h4 { color: var(--cyan); }
+.pillar p { font-size: 14px; margin: 0; }
+
+/* Module 1: Classical states */
+.classical-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.state-card {
+  position: relative; padding: 24px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--sc, var(--cyan)) 10%, transparent), color-mix(in srgb, var(--bg-0) 90%, transparent));
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+.state-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--sc) 50%, transparent); box-shadow: 0 0 30px color-mix(in srgb, var(--sc) 18%, transparent); }
+.state-card .badge {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em;
+  color: var(--sc); text-transform: uppercase; margin-bottom: 10px;
+}
+.state-card h3 { font-size: 22px; }
+.state-card .lattice {
+  margin: 14px 0; height: 60px; position: relative;
+  border: 1px dashed color-mix(in srgb, var(--sc) 30%, transparent);
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--bg-0) 50%, transparent);
+  overflow: hidden;
+}
+.state-card .lattice .atom {
+  position: absolute; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--sc); box-shadow: 0 0 6px var(--sc);
+}
+.state-card p { font-size: 13.5px; }
+.state-card .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line); font-family: var(--mono); font-size: 11px; }
+.state-card .stats div { color: var(--ink-3); }
+.state-card .stats strong { color: var(--ink-1); display: block; font-weight: 500; font-size: 12px; margin-top: 2px; }
+
+/* Phase diagram */
+.phase-card {
+  margin-top: 28px; padding: 28px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.phase-card h3 { font-size: 19px; }
+.phase-svg { display: block; max-width: 600px; margin: 18px auto 6px; }
+.phase-legend {
+  display: flex; gap: 18px; flex-wrap: wrap; justify-content: center;
+  font-family: var(--mono); font-size: 11px; color: var(--ink-2);
+}
+.phase-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.phase-legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+/* Module 2: Plasma */
+.plasma-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.plasma-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, rgba(255, 140, 77, 0.08), color-mix(in srgb, var(--bg-0) 90%, transparent));
+  position: relative; overflow: hidden;
+}
+.plasma-card::before {
+  content: ''; position: absolute; right: -30px; top: -30px; width: 120px; height: 120px;
+  border-radius: 50%; background: radial-gradient(circle, var(--plasma), transparent 70%);
+  opacity: 0.18; filter: blur(8px);
+}
+.plasma-card .label {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em;
+  color: var(--plasma); text-transform: uppercase; margin-bottom: 10px;
+}
+.plasma-card h3 { font-size: 19px; }
+.plasma-card p { font-size: 13.5px; }
+.plasma-card .stats {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px;
+  padding-top: 12px; border-top: 1px dashed var(--line);
+  font-family: var(--mono); font-size: 11px;
+}
+.plasma-card .stats span { color: var(--ink-3); }
+.plasma-card .stats strong { display: block; color: var(--ink-1); font-weight: 500; }
+
+/* Module 3: Quantum matter */
+.qmatter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.qmatter-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--violet) 10%, transparent), color-mix(in srgb, var(--bg-0) 92%, transparent));
+}
+.qmatter-card .tag {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em;
+  color: var(--violet-soft); text-transform: uppercase; margin-bottom: 10px;
+}
+.qmatter-card h3 { font-size: 19px; }
+.qmatter-card .temp {
+  font-family: var(--mono); font-size: 13px; color: var(--cyan);
+  margin: 10px 0; padding: 6px 10px;
+  background: color-mix(in srgb, var(--cyan) 8%, transparent);
+  border-left: 2px solid var(--cyan); border-radius: 0 4px 4px 0;
+  display: inline-block;
+}
+.qmatter-card p { font-size: 13.5px; }
+.qmatter-card .insight {
+  font-family: var(--serif); font-style: italic; color: var(--cyan-soft);
+  font-size: 14.5px; padding-top: 12px; border-top: 1px dashed var(--line); margin-top: 12px;
+}
+
+/* Module 4: Fermions vs Bosons */
+.fb-table {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  border: 1px solid var(--line-strong); border-radius: var(--r-md);
+  background: var(--line-strong); overflow: hidden;
+}
+@media (max-width: 700px) { .fb-table { grid-template-columns: 1fr; } }
+.fb-col {
+  background: var(--bg-1); padding: 28px;
+}
+.fb-col.fermion { background: linear-gradient(160deg, color-mix(in srgb, var(--magenta) 6%, var(--bg-1)), var(--bg-1)); }
+.fb-col.boson { background: linear-gradient(160deg, color-mix(in srgb, var(--field) 6%, var(--bg-1)), var(--bg-1)); }
+.fb-col .head {
+  display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap; gap: 4px;
+}
+.fb-col .head h3 { font-size: 24px; margin: 0; }
+.fb-col .spin {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em;
+  color: var(--ink-2);
+}
+.fb-col.fermion .spin { color: var(--magenta); }
+.fb-col.boson .spin { color: var(--field); }
+.fb-col p { font-size: 14px; }
+.fb-col h4 { color: var(--ink-2); margin-top: 16px; }
+.fb-col ul { padding-left: 18px; margin: 0; font-size: 13px; }
+.fb-col li { margin-bottom: 4px; color: var(--ink-1); }
+.fb-col .icon-row {
+  display: flex; gap: 6px; align-items: center; margin: 12px 0;
+}
+.fb-col .icon-row .slot {
+  width: 14px; height: 18px; border-radius: 2px;
+  border: 1px solid var(--line-strong);
+}
+.fb-col .icon-row .slot.taken { background: var(--magenta); border-color: var(--magenta); box-shadow: 0 0 6px var(--magenta); }
+.fb-col .icon-row .slot.boson-stack {
+  background: var(--field); border-color: var(--field); box-shadow: 0 0 6px var(--field);
+  position: relative;
+}
+.fb-col .icon-row .slot.boson-stack::after {
+  content: ''; position: absolute; inset: -2px; border: 1px solid var(--field); border-radius: 3px; opacity: 0.5;
+}
+.fb-col .stat-line {
+  font-family: var(--mono); font-size: 11px; color: var(--ink-3);
+  margin-top: 6px;
+}
+
+/* Module 5: Standard Model grid */
+.sm-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr) auto; gap: 8px;
+  align-items: stretch;
+}
+@media (max-width: 900px) { .sm-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .sm-grid { grid-template-columns: repeat(2, 1fr); } }
+.sm-cell {
+  position: relative;
+  padding: 14px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  cursor: pointer;
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+  min-height: 95px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.sm-cell:hover { transform: translateY(-2px); border-color: var(--pc); box-shadow: 0 0 18px color-mix(in srgb, var(--pc, var(--cyan)) 25%, transparent); }
+.sm-cell.quark { --pc: var(--magenta); }
+.sm-cell.lepton { --pc: var(--violet); }
+.sm-cell.gauge { --pc: var(--field); }
+.sm-cell.scalar { --pc: var(--photon); }
+.sm-cell .symbol {
+  font-family: var(--serif); font-size: 30px; font-weight: 500; color: var(--pc); line-height: 1;
+}
+.sm-cell .name { font-size: 12px; color: var(--ink-1); }
+.sm-cell .meta {
+  display: flex; justify-content: space-between; font-family: var(--mono); font-size: 9.5px;
+  color: var(--ink-3); letter-spacing: 0.04em;
+}
+.sm-cell.standalone { grid-column: span 1; }
+.sm-cell .tag {
+  position: absolute; top: 6px; right: 8px;
+  font-family: var(--mono); font-size: 9px; color: var(--pc); opacity: 0.7;
+}
+.sm-legend {
+  display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px;
+  font-family: var(--mono); font-size: 10px; color: var(--ink-2); letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.sm-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sm-legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+.sm-narrative {
+  margin-top: 24px; padding: 24px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.sm-narrative p { font-size: 14.5px; }
+.sm-narrative p:last-child { margin: 0; }
+
+/* Module 6: Exotic matter */
+.exotic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.exotic-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  border-top: 3px solid var(--ec, var(--violet));
+  transition: transform 0.2s;
+}
+.exotic-card:hover { transform: translateY(-3px); }
+.exotic-card .scale {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em;
+  color: var(--ec); text-transform: uppercase; margin-bottom: 10px;
+}
+.exotic-card h3 { font-size: 19px; }
+.exotic-card p { font-size: 13.5px; }
+.exotic-card .ext-meter { margin-top: 14px; font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+.exotic-card .ext-meter strong { display: block; color: var(--ink-1); font-weight: 500; font-size: 12px; }
+
+/* Module 7: Symmetry */
+.sym-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.sym-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.sym-card h3 { font-size: 18px; }
+.sym-card .vis {
+  margin: 14px 0; height: 70px; display: flex; gap: 4px; align-items: center;
+  padding: 8px 12px; border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--bg-0) 50%, transparent);
+}
+.sym-card .vis .row { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.sym-card .vis .arrow {
+  font-family: var(--mono); font-size: 16px; color: var(--cyan); text-align: center;
+}
+.sym-card p { font-size: 13.5px; }
+.sym-card .example {
+  font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: 0.06em;
+  padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 10px;
+}
+
+/* Module 8: Information */
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.info-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.info-card .num {
+  font-family: var(--serif); font-style: italic; font-size: 32px;
+  color: var(--cyan); line-height: 1; margin-bottom: 6px;
+}
+.info-card h3 { font-size: 19px; }
+.info-card .formula {
+  margin: 10px 0; padding: 8px 12px;
+  background: color-mix(in srgb, var(--bg-0) 50%, transparent);
+  border-left: 2px solid var(--violet); border-radius: 0 4px 4px 0;
+  font-family: var(--mono); font-size: 13px; color: var(--violet-soft);
+  overflow-x: auto;
+}
+.info-card p { font-size: 13.5px; }
+
+/* Module 9: Cosmological evolution rail */
+.cosmo-rail { overflow-x: auto; padding: 24px 0; scroll-snap-type: x mandatory; }
+.cosmo-rail::-webkit-scrollbar { height: 6px; }
+.cosmo-rail::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 99px; }
+.cosmo-track {
+  display: flex; gap: 14px; min-width: max-content; padding: 0 4px;
+  position: relative;
+}
+.cosmo-track::before {
+  content: ''; position: absolute; left: 24px; right: 24px; top: 64px; height: 2px;
+  background: linear-gradient(90deg, var(--magenta), var(--plasma), var(--photon), var(--cyan), var(--violet), var(--field));
+  opacity: 0.55;
+}
+.cosmo-card {
+  scroll-snap-align: start; flex: 0 0 280px;
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  position: relative; padding-top: 80px;
+}
+.cosmo-card .marker {
+  position: absolute; top: 56px; left: 50%; transform: translateX(-50%);
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--bg-0); border: 2px solid var(--cc, var(--cyan));
+  box-shadow: 0 0 12px var(--cc, var(--cyan));
+}
+.cosmo-card .when {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em;
+  color: var(--cc, var(--cyan)); text-align: center;
+  position: absolute; top: 18px; left: 0; right: 0;
+}
+.cosmo-card h3 { font-size: 17px; text-align: center; }
+.cosmo-card p { font-size: 13px; text-align: center; }
+.cosmo-card .matter {
+  font-family: var(--serif); font-style: italic; font-size: 13px;
+  color: var(--cc, var(--cyan)); text-align: center;
+  padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 10px;
+}
+
+/* Module 10: Future matter */
+.future-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.future-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--cyan) 5%, transparent), color-mix(in srgb, var(--bg-0) 92%, transparent));
+  position: relative;
+}
+.future-card .horizon {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em;
+  color: var(--cyan); text-transform: uppercase; margin-bottom: 8px;
+}
+.future-card h3 { font-size: 18px; }
+.future-card p { font-size: 13.5px; }
+.future-card .promise {
+  font-family: var(--serif); font-style: italic; font-size: 13.5px; color: var(--violet-soft);
+  padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 10px;
+}
+
+/* Synthesizer */
+.synth {
+  border: 1px solid var(--line-strong); border-radius: var(--r-lg);
+  padding: 36px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--violet) 6%, transparent), color-mix(in srgb, var(--bg-0) 90%, transparent));
+}
+.dim-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+.dim {
+  padding: 16px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--bg-0) 30%, transparent);
+}
+.dim h4 { color: var(--cyan); margin-bottom: 10px; }
+.dim-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.dim-opt {
+  padding: 5px 11px; font-size: 12px;
+  border: 1px solid var(--line-strong); border-radius: 99px;
+  background: transparent; color: var(--ink-2);
+  font-family: var(--mono); letter-spacing: 0.04em;
+  transition: all 0.18s;
+}
+.dim-opt:hover { border-color: var(--cyan); color: var(--ink-0); }
+.dim-opt.active { background: var(--cyan); border-color: var(--cyan); color: var(--bg-0); font-weight: 600; }
+.synth-out {
+  margin-top: 22px; padding: 26px;
+  border: 1px solid var(--line-strong); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--bg-0) 50%, transparent);
+  display: none;
+}
+.synth-out.shown { display: block; animation: rise 0.4s ease; }
+@keyframes rise { from { transform: translateY(10px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.synth-out h3 { color: var(--cyan); margin-bottom: 8px; }
+.synth-out .verdict { font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--ink-0); margin-bottom: 12px; }
+.synth-out .summary { font-size: 14.5px; color: var(--ink-1); }
+.synth-out .examples {
+  margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line);
+  font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); letter-spacing: 0.04em;
+}
+.synth-out .examples em { font-style: normal; color: var(--cyan); margin-right: 8px; text-transform: uppercase; font-size: 10px; letter-spacing: 0.14em; }
+.synth-disclaim {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em;
+  color: var(--ink-3); margin-top: 12px; text-transform: uppercase;
+}
+
+/* Glossary */
+.gloss-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.gloss {
+  padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.gloss .term { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--cyan); margin-bottom: 6px; }
+.gloss .def { font-size: 13px; color: var(--ink-1); margin: 0; }
+
+/* FAQ */
+.faqs { max-width: 880px; margin: 0 auto; }
+.faq { border-bottom: 1px solid var(--line); padding: 22px 0; }
+.faq summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  font-family: var(--sans); font-weight: 500; font-size: 19px; color: var(--ink-0);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: '+'; font-size: 24px; color: var(--cyan);
+  transition: transform 0.3s;
+}
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq .ans { padding-top: 12px; color: var(--ink-2); font-size: 14.5px; line-height: 1.7; }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); padding: 56px 24px 36px; margin-top: 60px;
+  background: color-mix(in srgb, var(--bg-0) 70%, transparent); }
+.foot-grid {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px;
+}
+@media (max-width: 800px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .foot-grid { grid-template-columns: 1fr; } }
+footer h5 { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); font-family: var(--mono); font-weight: 500; margin: 0 0 12px; }
+footer ul { list-style: none; padding: 0; margin: 0; }
+footer li { margin-bottom: 7px; }
+footer a { color: var(--ink-2); font-size: 13.5px; }
+footer a:hover { color: var(--cyan); }
+.foot-bottom {
+  max-width: var(--max); margin: 36px auto 0; padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  font-size: 11px; color: var(--ink-3); font-family: var(--mono); letter-spacing: 0.06em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-field" aria-hidden="true"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="glyph"></span>
+      <span data-i18n="brand">States of Reality</span>
+    </a>
+    <div class="nav-links">
+      <a href="#thesis" data-i18n="nav.thesis">Thesis</a>
+      <a href="#classical" data-i18n="nav.classical">Classical</a>
+      <a href="#plasma" data-i18n="nav.plasma">Plasma</a>
+      <a href="#quantum" data-i18n="nav.quantum">Quantum</a>
+      <a href="#fb" data-i18n="nav.fb">Fermion·Boson</a>
+      <a href="#standardmodel" data-i18n="nav.sm">Standard Model</a>
+      <a href="#exotic" data-i18n="nav.exotic">Exotic</a>
+      <a href="#symmetry" data-i18n="nav.symmetry">Symmetry</a>
+      <a href="#information" data-i18n="nav.info">Information</a>
+      <a href="#cosmology" data-i18n="nav.cosmo">Cosmology</a>
+      <a href="#future" data-i18n="nav.future">Future</a>
+      <a href="#synth" data-i18n="nav.synth">Synthesizer</a>
+      <a href="#glossary" data-i18n="nav.gloss">Glossary</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </div>
+    <div class="theme-switch" role="group" aria-label="Theme">
+      <button data-theme="dark" class="active">Dark</button>
+      <button data-theme="light">Light</button>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="en" class="active" aria-pressed="true">EN</button>
+      <button data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge"><span class="pulse"></span><span data-i18n="hero.badge">Atlas of matter, energy, and quantum states</span></div>
+    <h1 class="display"><span data-i18n-html="hero.headline">Reality is not <em>made of stuff</em>. It is energy, organised.</span></h1>
+    <p class="subtitle" data-i18n="hero.sub">A bilingual systems-level platform on the states of matter — classical, quantum, exotic, cosmological. Particles are field excitations. Phases are emergent regimes. The universe itself is a hierarchy of organised energy.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#thesis"><span data-i18n="hero.ctaPrimary">Begin the atlas</span><span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#synth"><span data-i18n="hero.ctaSecondary">Open the synthesizer</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ THESIS ============ -->
+<section id="thesis">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="th.eyebrow">Central Thesis</span>
+      <h2 data-i18n="th.title">Matter is <em>organised energy</em>, not static substance.</h2>
+    </div>
+    <div class="thesis-row">
+      <div>
+        <blockquote class="thesis-quote" data-i18n="th.quote">A solid is a phase. A particle is an excitation. A universe is a sequence of states it has occupied — and may yet occupy.</blockquote>
+      </div>
+      <div>
+        <p class="lede" data-i18n="th.body">Modern physics does not describe matter as the inert "stuff" of everyday intuition. It describes a hierarchy of organised energy: quantum fields, particle excitations, thermodynamic regimes, collective behaviours. Each "state of matter" is a way that vast numbers of constituents arrange themselves under specific constraints — temperature, pressure, density, quantum coherence, symmetry. Change the constraints, and a new state can emerge: lattice into liquid, neutral gas into plasma, ordinary matter into Bose-Einstein condensate. The atlas walks this hierarchy, from familiar phases up to neutron-star matter and the cosmological history of reality itself.</p>
+        <div class="thesis-pillars">
+          <div class="pillar"><h4 data-i18n="th.p1.t">Field excitation</h4><p data-i18n="th.p1.b">A particle is a localised vibration in a deeper field — not a tiny ball.</p></div>
+          <div class="pillar"><h4 data-i18n="th.p2.t">Phase, not substance</h4><p data-i18n="th.p2.b">"States of matter" are regimes; the same atoms can occupy many.</p></div>
+          <div class="pillar"><h4 data-i18n="th.p3.t">Statistics matter</h4><p data-i18n="th.p3.b">Fermi vs Bose statistics decide what kinds of structures can exist.</p></div>
+          <div class="pillar"><h4 data-i18n="th.p4.t">Emergent hierarchy</h4><p data-i18n="th.p4.b">Each scale's laws come from the next one's organisation.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 1 — CLASSICAL ============ -->
+<section id="classical">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">I</span><span data-i18n="m1.tag">Classical States Engine</span></div>
+      <h2 data-i18n="m1.title">Four familiar regimes — solid, liquid, gas, plasma — and the energy that walks between them.</h2>
+      <p class="lede" data-i18n="m1.intro">At the everyday end of the atlas, four classical states cover most of what humans encounter. Each is a regime in which kinetic energy and inter-particle binding sit in a different ratio. Cross the right threshold of temperature, pressure, or ionisation energy and the regime changes — sometimes continuously, more often as a sharp phase transition.</p>
+    </div>
+    <div class="classical-grid" id="classicalGrid"></div>
+
+    <div class="phase-card">
+      <h3 data-i18n="m1.phase.title">Pressure–temperature phase diagram</h3>
+      <p data-i18n="m1.phase.body">A schematic for a typical substance — water-like in flavour, but the topology is general. Three coexistence curves meet at the triple point; the liquid–gas line ends at the critical point, beyond which the distinction itself dissolves into a supercritical regime.</p>
+      <svg class="phase-svg" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="solidFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fefff" stop-opacity="0.20"/><stop offset="1" stop-color="#5fefff" stop-opacity="0.05"/></linearGradient>
+          <linearGradient id="liquidFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b58cff" stop-opacity="0.20"/><stop offset="1" stop-color="#b58cff" stop-opacity="0.05"/></linearGradient>
+          <linearGradient id="gasFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8c4d" stop-opacity="0.20"/><stop offset="1" stop-color="#ff8c4d" stop-opacity="0.05"/></linearGradient>
+          <linearGradient id="scFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffeb6e" stop-opacity="0.20"/><stop offset="1" stop-color="#ffeb6e" stop-opacity="0.05"/></linearGradient>
+        </defs>
+        <!-- regions -->
+        <path d="M40 40 L40 200 L240 200 L240 40 Z" fill="url(#solidFill)" />
+        <path d="M240 40 L240 200 L420 130 L460 60 L420 40 Z" fill="url(#liquidFill)" />
+        <path d="M40 200 L240 200 L420 130 L560 280 L40 280 Z" fill="url(#gasFill)" />
+        <path d="M420 40 L460 60 L420 130 L560 280 L560 40 Z" fill="url(#scFill)" opacity="0.8" />
+        <!-- coexistence lines -->
+        <path d="M240 200 L240 40" stroke="#5fefff" stroke-width="1.5" fill="none"/>
+        <path d="M240 200 L40 200" stroke="#5fefff" stroke-width="1.5" fill="none" opacity="0.4"/>
+        <path d="M240 200 L420 130" stroke="#b58cff" stroke-width="1.5" fill="none"/>
+        <path d="M240 200 L560 280" stroke="#ff8c4d" stroke-width="1.5" fill="none"/>
+        <!-- triple & critical points -->
+        <circle cx="240" cy="200" r="5" fill="#ffeb6e"/>
+        <text x="252" y="204" font-family="JetBrains Mono" font-size="10" fill="#f4f1ff">triple point</text>
+        <circle cx="420" cy="130" r="5" fill="#ff5cd6"/>
+        <text x="430" y="132" font-family="JetBrains Mono" font-size="10" fill="#f4f1ff">critical point</text>
+        <!-- region labels -->
+        <text x="120" y="120" font-family="Space Grotesk" font-size="20" fill="#5fefff" opacity="0.9">solid</text>
+        <text x="320" y="100" font-family="Space Grotesk" font-size="20" fill="#b58cff" opacity="0.9">liquid</text>
+        <text x="320" y="240" font-family="Space Grotesk" font-size="20" fill="#ff8c4d" opacity="0.9">gas</text>
+        <text x="478" y="200" font-family="Space Grotesk" font-size="14" fill="#ffeb6e" opacity="0.9">supercritical</text>
+        <!-- axes -->
+        <line x1="40" y1="280" x2="560" y2="280" stroke="#5a5876" stroke-width="1"/>
+        <line x1="40" y1="40" x2="40" y2="280" stroke="#5a5876" stroke-width="1"/>
+        <text x="290" y="305" font-family="JetBrains Mono" font-size="11" fill="#908dad" text-anchor="middle">temperature →</text>
+        <text x="20" y="160" font-family="JetBrains Mono" font-size="11" fill="#908dad" text-anchor="middle" transform="rotate(-90 20 160)">pressure →</text>
+      </svg>
+      <div class="phase-legend">
+        <span><i style="background:#5fefff"></i><span data-i18n="m1.phase.solid">Solid</span></span>
+        <span><i style="background:#b58cff"></i><span data-i18n="m1.phase.liquid">Liquid</span></span>
+        <span><i style="background:#ff8c4d"></i><span data-i18n="m1.phase.gas">Gas</span></span>
+        <span><i style="background:#ffeb6e"></i><span data-i18n="m1.phase.sc">Supercritical</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 2 — PLASMA ============ -->
+<section id="plasma">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">II</span><span data-i18n="m2.tag">Plasma &amp; Stellar Matter</span></div>
+      <h2 data-i18n="m2.title">Most of the visible universe is in the <em>fourth state</em>.</h2>
+      <p class="lede" data-i18n="m2.intro">Above tens of thousands of kelvin, atoms shed their electrons and matter becomes plasma — a hot, electrically conductive soup of nuclei and free electrons. Stars are plasma. Lightning is plasma. The corona, the solar wind, accretion disks, fusion reactors — all plasma. Earth's oceans and atmosphere are the strange exception, not the rule.</p>
+    </div>
+    <div class="plasma-grid" id="plasmaGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 3 — QUANTUM MATTER ============ -->
+<section id="quantum">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">III</span><span data-i18n="m3.tag">Quantum Matter</span></div>
+      <h2 data-i18n="m3.title">Cool a system far enough and the wavefunctions <em>overlap</em>.</h2>
+      <p class="lede" data-i18n="m3.intro">When thermal motion fades below the energy scale at which quantum coherence would normally be destroyed, particles can no longer be told apart from their own probability waves. Spectacular collective phenomena emerge — superfluids that climb walls, superconductors that expel magnetic fields, gases that condense into a single quantum state. The systems below all live in this regime.</p>
+    </div>
+    <div class="qmatter-grid" id="quantumGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 4 — FERMIONS vs BOSONS ============ -->
+<section id="fb">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IV</span><span data-i18n="m4.tag">Fermions vs Bosons</span></div>
+      <h2 data-i18n="m4.title">Two ways the universe lets particles share a state.</h2>
+      <p class="lede" data-i18n="m4.intro">Every particle in nature is either a fermion (half-integer spin) or a boson (integer spin). The difference is not aesthetic — it determines whether matter can stack or must spread. Without Pauli exclusion, atoms would collapse into a featureless soup. Without Bose statistics, photons could not synchronise into laser beams. Almost every macroscopic property of the world derives from this one binary rule.</p>
+    </div>
+    <div class="fb-table" id="fbTable"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 5 — STANDARD MODEL ============ -->
+<section id="standardmodel">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">V</span><span data-i18n="m5.tag">Quantum Fields &amp; the Standard Model</span></div>
+      <h2 data-i18n="m5.title">Seventeen fields that, together, build everything ordinary.</h2>
+      <p class="lede" data-i18n="m5.intro">The Standard Model is, so far, the most successful theory of matter humans have written. It describes seventeen quantum fields — twelve fermionic matter fields, four force-carrier boson fields, and the Higgs — whose excitations and interactions account for every observed particle phenomenon outside gravity and dark matter. Hover any cell to read the field's name, mass, and role.</p>
+    </div>
+    <div class="sm-grid" id="smGrid"></div>
+    <div class="sm-legend">
+      <span><i style="background:var(--magenta)"></i><span data-i18n="sm.quark">Quarks</span></span>
+      <span><i style="background:var(--violet)"></i><span data-i18n="sm.lepton">Leptons</span></span>
+      <span><i style="background:var(--field)"></i><span data-i18n="sm.gauge">Gauge bosons (forces)</span></span>
+      <span><i style="background:var(--photon)"></i><span data-i18n="sm.scalar">Scalar (Higgs)</span></span>
+    </div>
+    <div class="sm-narrative" id="smNarrative"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 6 — EXOTIC ============ -->
+<section id="exotic">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VI</span><span data-i18n="m6.tag">Exotic Matter &amp; Extreme Physics</span></div>
+      <h2 data-i18n="m6.title">When you push temperature, pressure, or density past the everyday, matter rearranges itself.</h2>
+      <p class="lede" data-i18n="m6.intro">Inside a neutron star, gravity is so strong that ordinary chemistry has been crushed out of existence. In the LHC's heaviest collisions, quarks themselves break free for a heartbeat. And out at galactic scales, the rotation of galaxies tells us five-sixths of the universe's mass-equivalent is something we have never seen directly. These are the regimes where the atlas leaves familiar ground.</p>
+    </div>
+    <div class="exotic-grid" id="exoticGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 7 — SYMMETRY ============ -->
+<section id="symmetry">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VII</span><span data-i18n="m7.tag">Symmetry &amp; Phase Transition</span></div>
+      <h2 data-i18n="m7.title">A phase transition is a <em>symmetry breaking</em> in disguise.</h2>
+      <p class="lede" data-i18n="m7.intro">When water freezes, it picks a lattice direction it didn't have to pick. When a magnet cools through its Curie point, it picks a north pole it didn't have to pick. When the Higgs field switched on in the early universe, it broke a symmetry the laws still privately respect. The same idea — order emerging by selection from a symmetric pre-state — runs from condensed-matter physics up to cosmology.</p>
+    </div>
+    <div class="sym-grid" id="symGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 8 — INFORMATION ============ -->
+<section id="information">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VIII</span><span data-i18n="m8.tag">Matter, Information &amp; Emergence</span></div>
+      <h2 data-i18n="m8.title">Is matter, at bottom, <em>information</em>?</h2>
+      <p class="lede" data-i18n="m8.intro">Statistical mechanics, quantum information, and black-hole thermodynamics all converge on the same uncomfortable suggestion: the bookkeeping of physical reality may be informational. A black hole's surface area scales with its entropy. Erasing a bit costs a measurable amount of energy. The states a system can occupy are countable, and the rules of motion preserve that count. Whether "it from bit" is metaphysics or future physics is open. The five frames below sketch what we know, and what we suspect.</p>
+    </div>
+    <div class="info-grid" id="infoGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 9 — COSMOLOGY ============ -->
+<section id="cosmology">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IX</span><span data-i18n="m9.tag">Cosmological Evolution</span></div>
+      <h2 data-i18n="m9.title">A timeline of the matter the universe has been.</h2>
+      <p class="lede" data-i18n="m9.intro">Read horizontally as a sequence of states. The universe began in a regime so hot that none of the structures we now call "ordinary matter" existed. Atoms, stars, heavy elements, planets, biology, minds — each is a state the universe entered, not the state it is. Scroll the rail.</p>
+    </div>
+    <div class="cosmo-rail">
+      <div class="cosmo-track" id="cosmoTrack"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 10 — FUTURE ============ -->
+<section id="future">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">X</span><span data-i18n="m10.tag">Future Matter &amp; Civilization</span></div>
+      <h2 data-i18n="m10.title">Six frontiers where civilizations may learn to <em>edit matter directly</em>.</h2>
+      <p class="lede" data-i18n="m10.intro">Each of these is, in its own way, a continuation of the cosmic history above. Quantum computers turn matter into computation. Programmable metamaterials let humans negotiate what a material is. Fusion lets us cradle a star. None is finished; all are within physics, not magic.</p>
+    </div>
+    <div class="future-grid" id="futureGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ SYNTHESIZER ============ -->
+<section id="synth">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="sy.eyebrow">Reality Synthesizer</span>
+      <h2 data-i18n="sy.title">Pick a regime. The atlas tells you what kind of matter lives there.</h2>
+      <p class="lede" data-i18n="sy.intro">Choose a value for each of six knobs — temperature, density, energy scale, quantum coherence, dominant statistics, and the symmetry regime. The synthesizer pattern-matches your selection against an internal table and writes a paragraph describing the most likely state of matter, plus a few real-world systems that occupy it. It runs entirely in your browser; no remote AI is called.</p>
+    </div>
+    <div class="synth">
+      <div class="dim-grid" id="synthDims"></div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+        <button class="btn btn-primary" id="runSynth"><span data-i18n="sy.run">Synthesize</span><span class="arrow">→</span></button>
+        <button class="btn btn-ghost" id="resetSynth" data-i18n="sy.reset">Reset</button>
+      </div>
+      <div class="synth-out" id="synthOut" aria-live="polite"></div>
+      <div class="synth-disclaim" data-i18n="sy.disclaim">⚠ Local rule-based synthesis · runs in the browser · no remote AI is called</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ GLOSSARY ============ -->
+<section id="glossary">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="gl.eyebrow">Glossary</span>
+      <h2 data-i18n="gl.title">Twelve terms the rest of the atlas leans on.</h2>
+    </div>
+    <div class="gloss-grid" id="glossGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="fq.eyebrow">FAQ</span>
+      <h2 data-i18n="fq.title">Honest answers, including the speculative ones.</h2>
+    </div>
+    <div class="faqs" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="brand" style="margin-bottom: 14px;">
+        <span class="glyph"></span>
+        <span data-i18n="brand">States of Reality</span>
+      </div>
+      <p style="font-size:13.5px; max-width: 50ch;" data-i18n="foot.tag">A bilingual systems-level atlas of matter, energy, and quantum states — built to make the underlying organisation of the universe legible without losing rigour.</p>
+    </div>
+    <div>
+      <h5 data-i18n="foot.modules">Modules</h5>
+      <ul>
+        <li><a href="#classical" data-i18n="nav.classical">Classical states</a></li>
+        <li><a href="#quantum" data-i18n="nav.quantum">Quantum matter</a></li>
+        <li><a href="#standardmodel" data-i18n="nav.sm">Standard Model</a></li>
+        <li><a href="#exotic" data-i18n="nav.exotic">Exotic matter</a></li>
+        <li><a href="#cosmology" data-i18n="nav.cosmo">Cosmological evolution</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 data-i18n="foot.about">About</h5>
+      <ul>
+        <li><a href="https://psyverse.fun" target="_blank" rel="noopener">Psyverse</a></li>
+        <li><a href="https://github.com/gewenbo888/states-of-reality" target="_blank" rel="noopener">Source on GitHub</a></li>
+        <li><span data-i18n="foot.licence">Public-interest, non-commercial</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 · <span data-i18n="brand">States of Reality</span></span>
+    <span data-i18n="foot.note">Static · no backend · no tracking beyond aggregate visit counts</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   STATES OF REALITY — single-file static atlas
+   ============================================================ */
+
+/* ---------- i18n DICTIONARY ---------- */
+const I18N = {
+  en: {
+    brand: "States of Reality",
+    "nav.thesis": "Thesis", "nav.classical": "Classical", "nav.plasma": "Plasma", "nav.quantum": "Quantum",
+    "nav.fb": "Fermion·Boson", "nav.sm": "Standard Model", "nav.exotic": "Exotic",
+    "nav.symmetry": "Symmetry", "nav.info": "Information", "nav.cosmo": "Cosmology",
+    "nav.future": "Future", "nav.synth": "Synthesizer", "nav.gloss": "Glossary", "nav.faq": "FAQ",
+    "hero.badge": "Atlas of matter, energy, and quantum states",
+    "hero.headline": "Reality is not <em>made of stuff</em>. It is energy, organised.",
+    "hero.sub": "A bilingual systems-level platform on the states of matter — classical, quantum, exotic, cosmological. Particles are field excitations. Phases are emergent regimes. The universe itself is a hierarchy of organised energy.",
+    "hero.ctaPrimary": "Begin the atlas", "hero.ctaSecondary": "Open the synthesizer",
+    "th.eyebrow": "Central Thesis",
+    "th.title": "Matter is <em>organised energy</em>, not static substance.",
+    "th.quote": "A solid is a phase. A particle is an excitation. A universe is a sequence of states it has occupied — and may yet occupy.",
+    "th.body": "Modern physics does not describe matter as the inert \"stuff\" of everyday intuition. It describes a hierarchy of organised energy: quantum fields, particle excitations, thermodynamic regimes, collective behaviours. Each \"state of matter\" is a way that vast numbers of constituents arrange themselves under specific constraints — temperature, pressure, density, quantum coherence, symmetry. Change the constraints, and a new state can emerge: lattice into liquid, neutral gas into plasma, ordinary matter into Bose-Einstein condensate. The atlas walks this hierarchy, from familiar phases up to neutron-star matter and the cosmological history of reality itself.",
+    "th.p1.t": "Field excitation", "th.p1.b": "A particle is a localised vibration in a deeper field — not a tiny ball.",
+    "th.p2.t": "Phase, not substance", "th.p2.b": "\"States of matter\" are regimes; the same atoms can occupy many.",
+    "th.p3.t": "Statistics matter", "th.p3.b": "Fermi vs Bose statistics decide what kinds of structures can exist.",
+    "th.p4.t": "Emergent hierarchy", "th.p4.b": "Each scale's laws come from the next one's organisation.",
+    "m1.tag": "Classical States Engine",
+    "m1.title": "Four familiar regimes — solid, liquid, gas, plasma — and the energy that walks between them.",
+    "m1.intro": "At the everyday end of the atlas, four classical states cover most of what humans encounter. Each is a regime in which kinetic energy and inter-particle binding sit in a different ratio. Cross the right threshold of temperature, pressure, or ionisation energy and the regime changes — sometimes continuously, more often as a sharp phase transition.",
+    "m1.phase.title": "Pressure–temperature phase diagram",
+    "m1.phase.body": "A schematic for a typical substance — water-like in flavour, but the topology is general. Three coexistence curves meet at the triple point; the liquid–gas line ends at the critical point, beyond which the distinction itself dissolves into a supercritical regime.",
+    "m1.phase.solid": "Solid", "m1.phase.liquid": "Liquid", "m1.phase.gas": "Gas", "m1.phase.sc": "Supercritical",
+    "m2.tag": "Plasma & Stellar Matter",
+    "m2.title": "Most of the visible universe is in the <em>fourth state</em>.",
+    "m2.intro": "Above tens of thousands of kelvin, atoms shed their electrons and matter becomes plasma — a hot, electrically conductive soup of nuclei and free electrons. Stars are plasma. Lightning is plasma. The corona, the solar wind, accretion disks, fusion reactors — all plasma. Earth's oceans and atmosphere are the strange exception, not the rule.",
+    "m3.tag": "Quantum Matter",
+    "m3.title": "Cool a system far enough and the wavefunctions <em>overlap</em>.",
+    "m3.intro": "When thermal motion fades below the energy scale at which quantum coherence would normally be destroyed, particles can no longer be told apart from their own probability waves. Spectacular collective phenomena emerge — superfluids that climb walls, superconductors that expel magnetic fields, gases that condense into a single quantum state. The systems below all live in this regime.",
+    "m4.tag": "Fermions vs Bosons",
+    "m4.title": "Two ways the universe lets particles share a state.",
+    "m4.intro": "Every particle in nature is either a fermion (half-integer spin) or a boson (integer spin). The difference is not aesthetic — it determines whether matter can stack or must spread. Without Pauli exclusion, atoms would collapse into a featureless soup. Without Bose statistics, photons could not synchronise into laser beams. Almost every macroscopic property of the world derives from this one binary rule.",
+    "m5.tag": "Quantum Fields & the Standard Model",
+    "m5.title": "Seventeen fields that, together, build everything ordinary.",
+    "m5.intro": "The Standard Model is, so far, the most successful theory of matter humans have written. It describes seventeen quantum fields — twelve fermionic matter fields, four force-carrier boson fields, and the Higgs — whose excitations and interactions account for every observed particle phenomenon outside gravity and dark matter. Hover any cell to read the field's name, mass, and role.",
+    "sm.quark": "Quarks", "sm.lepton": "Leptons", "sm.gauge": "Gauge bosons (forces)", "sm.scalar": "Scalar (Higgs)",
+    "m6.tag": "Exotic Matter & Extreme Physics",
+    "m6.title": "When you push temperature, pressure, or density past the everyday, matter rearranges itself.",
+    "m6.intro": "Inside a neutron star, gravity is so strong that ordinary chemistry has been crushed out of existence. In the LHC's heaviest collisions, quarks themselves break free for a heartbeat. And out at galactic scales, the rotation of galaxies tells us five-sixths of the universe's mass-equivalent is something we have never seen directly. These are the regimes where the atlas leaves familiar ground.",
+    "m7.tag": "Symmetry & Phase Transition",
+    "m7.title": "A phase transition is a <em>symmetry breaking</em> in disguise.",
+    "m7.intro": "When water freezes, it picks a lattice direction it didn't have to pick. When a magnet cools through its Curie point, it picks a north pole it didn't have to pick. When the Higgs field switched on in the early universe, it broke a symmetry the laws still privately respect. The same idea — order emerging by selection from a symmetric pre-state — runs from condensed-matter physics up to cosmology.",
+    "m8.tag": "Matter, Information & Emergence",
+    "m8.title": "Is matter, at bottom, <em>information</em>?",
+    "m8.intro": "Statistical mechanics, quantum information, and black-hole thermodynamics all converge on the same uncomfortable suggestion: the bookkeeping of physical reality may be informational. A black hole's surface area scales with its entropy. Erasing a bit costs a measurable amount of energy. The states a system can occupy are countable, and the rules of motion preserve that count. Whether \"it from bit\" is metaphysics or future physics is open. The five frames below sketch what we know, and what we suspect.",
+    "m9.tag": "Cosmological Evolution",
+    "m9.title": "A timeline of the matter the universe has been.",
+    "m9.intro": "Read horizontally as a sequence of states. The universe began in a regime so hot that none of the structures we now call \"ordinary matter\" existed. Atoms, stars, heavy elements, planets, biology, minds — each is a state the universe entered, not the state it is. Scroll the rail.",
+    "m10.tag": "Future Matter & Civilization",
+    "m10.title": "Six frontiers where civilizations may learn to <em>edit matter directly</em>.",
+    "m10.intro": "Each of these is, in its own way, a continuation of the cosmic history above. Quantum computers turn matter into computation. Programmable metamaterials let humans negotiate what a material is. Fusion lets us cradle a star. None is finished; all are within physics, not magic.",
+    "sy.eyebrow": "Reality Synthesizer",
+    "sy.title": "Pick a regime. The atlas tells you what kind of matter lives there.",
+    "sy.intro": "Choose a value for each of six knobs — temperature, density, energy scale, quantum coherence, dominant statistics, and the symmetry regime. The synthesizer pattern-matches your selection against an internal table and writes a paragraph describing the most likely state of matter, plus a few real-world systems that occupy it. It runs entirely in your browser; no remote AI is called.",
+    "sy.run": "Synthesize", "sy.reset": "Reset",
+    "sy.disclaim": "⚠ Local rule-based synthesis · runs in the browser · no remote AI is called",
+    "sy.empty": "Pick a value in every dimension to synthesize a state.",
+    "sy.verdictHead": "Likely state",
+    "sy.summaryHead": "What the regime implies",
+    "sy.examplesHead": "Real systems near here",
+    "gl.eyebrow": "Glossary", "gl.title": "Twelve terms the rest of the atlas leans on.",
+    "fq.eyebrow": "FAQ", "fq.title": "Honest answers, including the speculative ones.",
+    "foot.tag": "A bilingual systems-level atlas of matter, energy, and quantum states — built to make the underlying organisation of the universe legible without losing rigour.",
+    "foot.modules": "Modules", "foot.about": "About",
+    "foot.licence": "Public-interest, non-commercial",
+    "foot.note": "Static · no backend · no tracking beyond aggregate visit counts",
+    "state.examples": "Examples", "state.scale": "Scale",
+    "plasma.fraction": "Fraction of visible matter", "plasma.scale": "Temperature",
+    "fb.spin": "Spin", "fb.statistics": "Statistics", "fb.examples": "Examples", "fb.role": "Role in nature",
+    "exotic.density": "Density", "exotic.condition": "Condition",
+    "sym.before": "Before", "sym.after": "After", "sym.example": "Example",
+    "cosmo.matter": "Dominant matter",
+    "future.horizon": "Horizon"
+  },
+  zh: {
+    brand: "实在之相",
+    "nav.thesis": "命题", "nav.classical": "经典态", "nav.plasma": "等离子体", "nav.quantum": "量子物质",
+    "nav.fb": "费米子·玻色子", "nav.sm": "标准模型", "nav.exotic": "奇异物质",
+    "nav.symmetry": "对称性", "nav.info": "信息", "nav.cosmo": "宇宙学",
+    "nav.future": "未来物质", "nav.synth": "合成器", "nav.gloss": "术语", "nav.faq": "问答",
+    "hero.badge": "物质、能量与量子态的图谱",
+    "hero.headline": "实在不是<em>由「物」构成</em>。它是能量，被组织起来。",
+    "hero.sub": "一份双语的系统级平台：物质的诸种相——经典、量子、奇异、宇宙学。粒子是场的激发。相是涌现的格局。宇宙本身，是被组织的能量的层级。",
+    "hero.ctaPrimary": "进入图谱", "hero.ctaSecondary": "打开合成器",
+    "th.eyebrow": "中心命题",
+    "th.title": "物质是<em>被组织的能量</em>，而不是静态的「物」。",
+    "th.quote": "固体是一种相。粒子是一次激发。一个宇宙，是它曾占据——并仍可能占据——的诸种态的序列。",
+    "th.body": "现代物理学不把物质描述为日常直觉中的惰性「物」。它描述的是一个被组织的能量的层级：量子场、粒子激发、热力学格局、集体行为。每一种「物质相」都是大量构成体在特定约束下排列自己的方式——温度、压强、密度、量子相干、对称性。改变这些约束，新的相便可能涌现：晶格化为液体、中性气体化为等离子体、寻常物质化为玻色—爱因斯坦凝聚。本图谱沿着这一层级行走，从熟悉的相，一直走到中子星物质与宇宙史本身。",
+    "th.p1.t": "场的激发", "th.p1.b": "粒子是更深一层场的局域振动——不是小球。",
+    "th.p2.t": "相，而非物", "th.p2.b": "「物质相」是格局；同样的原子可占据多种相。",
+    "th.p3.t": "统计很重要", "th.p3.b": "费米与玻色统计决定能存在哪些结构。",
+    "th.p4.t": "层级涌现", "th.p4.b": "每一尺度的规律都来自下一尺度的组织。",
+    "m1.tag": "经典物质相引擎",
+    "m1.title": "四种熟悉的格局——固、液、气、等离子体——以及在其间走动的能量。",
+    "m1.intro": "在图谱日常的一端，四种经典相覆盖了人类大部分接触到的物质。每一相是动能与粒间束缚以不同比例存在的格局。越过温度、压强或电离能的某一阈值，格局即变——有时连续，更多时以相变的形式骤变。",
+    "m1.phase.title": "压强—温度相图",
+    "m1.phase.body": "一份典型物质的示意图——风味偏「水」，但其拓扑通用。三条共存曲线交于三相点；液—气曲线终于临界点，越过它，连「液」与「气」之分本身也消失，进入超临界态。",
+    "m1.phase.solid": "固体", "m1.phase.liquid": "液体", "m1.phase.gas": "气体", "m1.phase.sc": "超临界",
+    "m2.tag": "等离子体与恒星物质",
+    "m2.title": "可见宇宙中的大多数，处于<em>第四态</em>。",
+    "m2.intro": "在数万开尔文以上，原子失去电子，物质成为等离子体——核与自由电子的高温导电汤。恒星是等离子体，闪电是等离子体；日冕、太阳风、吸积盘、聚变反应堆——皆是等离子体。地球的海洋与大气，反而是奇怪的例外。",
+    "m3.tag": "量子物质",
+    "m3.title": "把系统冷到足够低，波函数便会<em>相互重叠</em>。",
+    "m3.intro": "当热运动衰减到通常会破坏量子相干的能量尺度之下，粒子已无法再与它们的概率波区分开来。壮观的集体现象由此涌现——能爬墙的超流、能排斥磁场的超导、能凝聚为单一量子态的气体。下面的系统，都生活在这一格局里。",
+    "m4.tag": "费米子与玻色子",
+    "m4.title": "宇宙允许粒子共占同一态的两种方式。",
+    "m4.intro": "自然中的每一种粒子要么是费米子（半整数自旋），要么是玻色子（整数自旋）。区别不只是审美——它决定物质能否「堆叠」，还是必须「散开」。没有泡利不相容，原子会塌成无结构的汤；没有玻色统计，光子也不能同步成激光。世界几乎所有宏观性质，都来自这一二元规则。",
+    "m5.tag": "量子场与标准模型",
+    "m5.title": "十七个场，合起来构造寻常的一切。",
+    "m5.intro": "标准模型，是迄今人类写出的最成功的物质理论。它描述十七个量子场——十二个费米子物质场、四个力载体玻色场，以及希格斯——其激发与相互作用，可解释除引力与暗物质以外的全部已观测粒子现象。把鼠标放在任意格子上，即可读出该场的名称、质量与作用。",
+    "sm.quark": "夸克", "sm.lepton": "轻子", "sm.gauge": "规范玻色子（力）", "sm.scalar": "标量（希格斯）",
+    "m6.tag": "奇异物质与极端物理",
+    "m6.title": "当你把温度、压强或密度推过日常，物质便重排。",
+    "m6.intro": "中子星内部，引力强到把寻常化学碾压出局；LHC 最重的对撞中，夸克本身在一瞬间得以「自由」；星系尺度上，星系自转告诉我们：宇宙质能的六分之五，是我们从未直接看见过的什么。这些，是图谱离开熟悉地面的格局。",
+    "m7.tag": "对称性与相变",
+    "m7.title": "相变，是一次伪装的<em>对称性破缺</em>。",
+    "m7.intro": "水结冰时，它「挑出」了一条原本不必挑的晶格方向。磁体冷过居里点时，它挑出一根原本不必挑的北极。早期宇宙中希格斯场开启时，它打破了规律本身仍私下尊重的一种对称。同一个想法——秩序由对称的前态中被「选出」——从凝聚态一路走到宇宙学。",
+    "m8.tag": "物质、信息与涌现",
+    "m8.title": "在最深处，物质是<em>信息</em>吗？",
+    "m8.intro": "统计力学、量子信息与黑洞热力学，都汇向同一个不安的提示：物理实在的「记账方式」也许是信息式的。一个黑洞的表面积，按其熵增长；擦除一个比特，要付出可测的能量；一个系统能够占据的态可数，而运动规律守恒着这个数。「万物源于比特」是形而上学还是未来物理学，仍是开放问题。下面五帧，画出我们已知的与所怀疑的。",
+    "m9.tag": "宇宙学演化",
+    "m9.title": "宇宙曾经是的物质——一份时间线。",
+    "m9.intro": "横向地把它读为一段态的序列。宇宙起初的格局之热，使我们今日称作「寻常物质」的结构皆不存在。原子、恒星、重元素、行星、生物、心灵——每一项都是宇宙曾经进入的态，不是它现在的态。把横轨向右滚动。",
+    "m10.tag": "未来物质与文明",
+    "m10.title": "六个前沿，文明在其上学着<em>直接编辑物质</em>。",
+    "m10.intro": "每一项都以自己的方式延续上面的宇宙史。量子计算把物质变成计算；可编程超材料让人类与「材料是什么」议价；聚变让我们怀里抱一颗星。没有一项已成定局；全部都在物理学之内，而非魔法。",
+    "sy.eyebrow": "实在合成器",
+    "sy.title": "选一个格局，图谱告诉你那里住着什么样的物质。",
+    "sy.intro": "为六个旋钮各选一个值——温度、密度、能量尺度、量子相干、主导统计、以及对称格局。合成器把你的选择与一张内部表格做模式匹配，并写下一段文字，描述最可能的物质态，并列出几个真实存在于该格局的系统。完全在你的浏览器中运行；不调用任何远端 AI。",
+    "sy.run": "合成", "sy.reset": "重置",
+    "sy.disclaim": "⚠ 本地基于规则的合成 · 在浏览器中运行 · 不调用任何远端 AI",
+    "sy.empty": "请为每个维度都选一个值，再合成态。",
+    "sy.verdictHead": "可能的物质态",
+    "sy.summaryHead": "该格局意味着什么",
+    "sy.examplesHead": "附近的真实系统",
+    "gl.eyebrow": "术语", "gl.title": "图谱其余部分倚赖的十二个词。",
+    "fq.eyebrow": "问答", "fq.title": "诚实的回答，包括思辨性的那些。",
+    "foot.tag": "一份双语的、系统级的图谱：物质、能量与量子态——为让宇宙的底层组织在不丢失严谨的前提下变得可读而建。",
+    "foot.modules": "模块", "foot.about": "关于",
+    "foot.licence": "公益项目 · 非商业",
+    "foot.note": "静态 · 无后端 · 仅有聚合访问量",
+    "state.examples": "举例", "state.scale": "尺度",
+    "plasma.fraction": "占可见物质比", "plasma.scale": "温度",
+    "fb.spin": "自旋", "fb.statistics": "统计", "fb.examples": "举例", "fb.role": "在自然中的作用",
+    "exotic.density": "密度", "exotic.condition": "条件",
+    "sym.before": "破缺前", "sym.after": "破缺后", "sym.example": "举例",
+    "cosmo.matter": "主导物质",
+    "future.horizon": "时间尺度"
+  }
+};
+
+/* ---------- DATA ---------- */
+
+/* Module 1 — classical states. Each lattice "atom" is positioned so the visual stylises the regime. */
+const STATES = [
+  { id: 'solid', color: '#5fefff',
+    atoms: Array.from({length: 18}, (_,i) => ({x: 8 + (i%6)*16, y: 12 + Math.floor(i/6)*16})),
+    en: { t: 'Solid', badge: 'lattice · low entropy', body: 'Atoms locked into a lattice; only thermal vibrations. Long-range order; defined shape and volume.', tnum: '0 K — melt point', exam: 'Ice, salt, silicon, diamond' },
+    zh: { t: '固体', badge: '晶格 · 低熵', body: '原子被锁在晶格中，只剩热振动。长程有序；形状与体积都确定。', tnum: '0 K — 熔点', exam: '冰、盐、硅、金刚石' } },
+  { id: 'liquid', color: '#b58cff',
+    atoms: Array.from({length: 22}, () => ({x: 5 + Math.random()*92, y: 6 + Math.random()*48})),
+    en: { t: 'Liquid', badge: 'flow · short-range order', body: 'Atoms slide past one another; density similar to solid but no lattice. Conforms to container; defined volume.', tnum: 'melt — boil', exam: 'Water, mercury, molten metal' },
+    zh: { t: '液体', badge: '流动 · 短程有序', body: '原子彼此滑过；密度近似固体，但无晶格。随容器而形，体积确定。', tnum: '熔点 — 沸点', exam: '水、汞、熔融金属' } },
+  { id: 'gas', color: '#ff8c4d',
+    atoms: Array.from({length: 14}, () => ({x: 5 + Math.random()*92, y: 4 + Math.random()*52})),
+    en: { t: 'Gas', badge: 'free flight · high entropy', body: 'Atoms move freely, separated by many diameters; density 1000× lower than the liquid. Fills whatever container it is given.', tnum: 'boil — ionisation', exam: 'Air, steam, nitrogen, helium' },
+    zh: { t: '气体', badge: '自由飞行 · 高熵', body: '原子自由飞动，相互间距以直径数量计；密度比液体低约千倍。形与体积皆随容器。', tnum: '沸点 — 电离', exam: '空气、水蒸气、氮、氦' } },
+  { id: 'plasma', color: '#ff5cd6',
+    atoms: Array.from({length: 24}, () => ({x: 5 + Math.random()*92, y: 4 + Math.random()*52})),
+    en: { t: 'Plasma', badge: 'ionised · conductive', body: 'Atoms have lost electrons; nuclei and free electrons move independently. Conducts electricity, responds to magnetic fields, glows.', tnum: '~10⁴ K and above', exam: 'Sun, lightning, fluorescent lamp, fusion plasma' },
+    zh: { t: '等离子体', badge: '电离 · 导电', body: '原子已失去电子；核与自由电子独立运动。导电、响应磁场、发光。', tnum: '约 10⁴ K 以上', exam: '太阳、闪电、荧光灯、聚变等离子体' } }
+];
+
+/* Module 2 — plasma systems */
+const PLASMAS = [
+  { en: { label: 'Stellar core · main sequence', t: 'Solar plasma core', body: 'Hydrogen fusing into helium under crushing pressure; the dominant calorie source for the entire solar system.', temp: '~15 × 10⁶ K', density: '~150 g/cm³' },
+    zh: { label: '恒星核心 · 主序', t: '太阳等离子体核', body: '在巨大压强下，氢聚变为氦；整个太阳系的能量来源都在这里。', temp: '约 1.5 × 10⁷ K', density: '约 150 g/cm³' } },
+  { en: { label: 'Stellar atmosphere', t: 'Solar corona', body: 'A million-kelvin halo around the much cooler photosphere — its heating mechanism is still actively researched.', temp: '~10⁶ K', density: '~10⁻¹⁵ g/cm³' },
+    zh: { label: '恒星大气', t: '日冕', body: '环绕在远低温光球之外的百万开尔文晕；其加热机制至今仍在被研究。', temp: '约 10⁶ K', density: '约 10⁻¹⁵ g/cm³' } },
+  { en: { label: 'Interplanetary', t: 'Solar wind', body: 'A continuous outflow of charged particles streaming past the planets, carving the heliosphere bubble that protects us from cosmic rays.', temp: '~10⁵ K', density: '~10 atoms/cm³' },
+    zh: { label: '行星际', t: '太阳风', body: '持续从太阳流出的带电粒子流，刻出保护我们的日球层泡。', temp: '约 10⁵ K', density: '约 10 原子/cm³' } },
+  { en: { label: 'Interstellar', t: 'Nebular plasma', body: 'Diffuse clouds of gas ionised by nearby young stars; the visible "pillars" of star-forming regions are exactly this.', temp: '~10⁴ K', density: '~10² atoms/cm³' },
+    zh: { label: '星际', t: '星云等离子体', body: '被附近年轻恒星电离的稀薄气体云；恒星形成区里那些可见的「柱」就是它。', temp: '约 10⁴ K', density: '约 10² 原子/cm³' } },
+  { en: { label: 'Atmospheric', t: 'Lightning', body: 'A short-lived plasma channel of ~30,000 K — five times hotter than the sun\'s surface, lasting milliseconds.', temp: '~3 × 10⁴ K', density: '~atmospheric' },
+    zh: { label: '大气', t: '闪电', body: '短暂存在的等离子体通道，约 3 万 K——比太阳表面热五倍，但只持续毫秒。', temp: '约 3 × 10⁴ K', density: '约 大气' } },
+  { en: { label: 'Engineered', t: 'Fusion plasma (tokamak)', body: 'Magnetically confined deuterium-tritium plasma; the engineering target of ITER, SPARC, and successors.', temp: '~150 × 10⁶ K', density: '~10⁻⁸ g/cm³' },
+    zh: { label: '工程', t: '聚变等离子体（托卡马克）', body: '磁约束的氘氚等离子体；ITER、SPARC 及其后继的工程目标。', temp: '约 1.5 × 10⁸ K', density: '约 10⁻⁸ g/cm³' } },
+  { en: { label: 'Engineered', t: 'Cold plasma (fluorescent, neon)', body: 'Low-density gas excited by an electric field; electrons hot but ions near room temperature. The basis of most plasma display and lighting tech.', temp: '300 K (ions) / 10⁴ K (e⁻)', density: '~atmospheric' },
+    zh: { label: '工程', t: '冷等离子体（荧光、霓虹）', body: '由电场激发的低密度气体；电子高温，离子近常温。多数等离子显示与照明的基础。', temp: '300 K（离子）/ 10⁴ K（电子）', density: '约 大气' } },
+  { en: { label: 'Cosmic-scale', t: 'Intracluster medium', body: 'Hot, X-ray-emitting plasma that fills the space between galaxies in a cluster — the largest plasma reservoirs in the universe.', temp: '10⁷ — 10⁸ K', density: '~10⁻³ atoms/cm³' },
+    zh: { label: '宇宙尺度', t: '团内介质', body: '充满星系团星际空间的高温等离子体，发出 X 射线——宇宙中最大的等离子体蓄水池。', temp: '10⁷ — 10⁸ K', density: '约 10⁻³ 原子/cm³' } }
+];
+
+/* Module 3 — quantum matter */
+const QMATTER = [
+  { en: { tag: 'Bosonic condensate', t: 'Bose-Einstein condensate', temp: '< 100 nK', body: 'A dilute gas of bosons cooled until thousands of atoms occupy the lowest quantum state simultaneously, behaving as a single coherent matter wave.', insight: 'A "fifth state of matter" first observed in 1995 (Cornell, Wieman, Ketterle, Nobel 2001).' },
+    zh: { tag: '玻色子凝聚', t: '玻色—爱因斯坦凝聚', temp: '< 100 nK', body: '稀薄玻色子气体被冷却到数千原子同时占据最低量子态，作为一个相干的物质波运行。', insight: '「第五态」，1995 年首次实现（科内尔、维曼、克特勒，2001 年诺贝尔）。' } },
+  { en: { tag: 'Bosonic flow', t: 'Superfluid helium-4', temp: '< 2.17 K', body: 'Liquid helium below the lambda point flows with zero viscosity, climbs walls, and propagates a "second sound" wave of pure thermal disturbance.', insight: 'The first hint that quantum mechanics has macroscopic, room-scale consequences.' },
+    zh: { tag: '玻色子流', t: '超流氦-4', temp: '< 2.17 K', body: '低于 λ 点的液氦以零粘度流动，可爬上容器壁，并能传播纯热扰动的「第二声」。', insight: '量子力学具有宏观、房间尺度后果的最早暗示。' } },
+  { en: { tag: 'Fermionic pair condensate', t: 'Superfluid helium-3', temp: '< 2.6 mK', body: 'Helium-3 atoms (fermions) form Cooper-like pairs and condense into a richly textured superfluid with multiple anisotropic phases.', insight: 'A direct mechanical analogue of high-Tc superconductivity, in a neutral fluid.' },
+    zh: { tag: '费米子配对凝聚', t: '超流氦-3', temp: '< 2.6 mK', body: '氦-3 原子（费米子）形成类库珀对，凝聚为有多重各向异性相的丰富超流。', insight: '高温超导的直接力学类比——在中性流体中。' } },
+  { en: { tag: 'Charged superflow', t: 'Conventional superconductor', temp: '< 30 K (Type-I/II)', body: 'Below the critical temperature, electrons pair via lattice phonons; current flows with literally zero resistance and external magnetic fields are expelled.', insight: 'Maglev, MRI machines, and most quantum-computing qubits all rely on this regime.' },
+    zh: { tag: '带电超流', t: '常规超导体', temp: '< 30 K（I/II 型）', body: '低于临界温度，电子通过晶格声子配对；电流以严格零电阻流动，外磁场被排出。', insight: '磁悬浮、MRI 与大多数量子计算量子比特，都依赖此格局。' } },
+  { en: { tag: 'Unconventional', t: 'High-Tc superconductor', temp: '< 138 K (cuprates)', body: 'Cuprate, iron-pnictide, and (claimed) hydride superconductors break the conventional BCS ceiling; the pairing mechanism in many cases is still debated.', insight: 'Room-temperature superconductivity remains a holy grail and a much-litigated frontier.' },
+    zh: { tag: '非常规', t: '高温超导体', temp: '< 138 K（铜氧化物）', body: '铜氧化物、铁基与（被宣称的）氢化物超导体突破常规 BCS 上限；多数体系中的配对机制仍有争议。', insight: '室温超导仍是圣杯——一个被反复诉讼的前沿。' } },
+  { en: { tag: 'Degenerate fermions', t: 'Fermi-degenerate gas', temp: '< T_F', body: 'A gas of fermions packed so densely that Pauli exclusion alone supplies most of its pressure — quantum statistics, not heat, is what holds it up.', insight: 'White dwarfs are stabilised by exactly this electron-degeneracy pressure.' },
+    zh: { tag: '简并费米子', t: '费米简并气体', temp: '< 费米温度', body: '费米子气体的密度高到泡利不相容本身提供了大部分压强——撑住它的是量子统计，不是热。', insight: '白矮星正是被这种电子简并压撑住的。' } },
+  { en: { tag: 'Topological', t: 'Topological insulator', temp: 'engineering-relevant', body: 'A solid that insulates inside but conducts on its surface — and the surface conduction is protected by a topological invariant against many local perturbations.', insight: 'A potential platform for fault-tolerant quantum computation.' },
+    zh: { tag: '拓扑', t: '拓扑绝缘体', temp: '工程可及', body: '内部绝缘、表面导电的固体——其表面导电由一个拓扑不变量保护，对许多局部扰动免疫。', insight: '容错量子计算的潜在平台。' } },
+  { en: { tag: 'Disordered quantum', t: 'Quantum spin liquid', temp: '< 1 K (typical)', body: 'A magnetic state in which spins entangle in long-range correlated patterns without ever ordering, even at absolute zero. Excitations behave like fractional particles.', insight: 'Possibly hosts anyons — particles that are neither fermions nor bosons in two dimensions.' },
+    zh: { tag: '失序量子', t: '量子自旋液体', temp: '< 1 K（典型）', body: '一种磁性态：自旋以长程关联模式纠缠，但即使在绝对零度也不有序；激发表现得像「分数粒子」。', insight: '可能承载「任意子」——二维下既非费米子也非玻色子的粒子。' } }
+];
+
+/* Module 4 — Fermions vs Bosons */
+const FB = {
+  fermion: {
+    en: { t: 'Fermions', spin: 'spin · ½, ³⁄₂, ...',
+          body: 'Half-integer spin. Two identical fermions cannot occupy the same quantum state — the Pauli exclusion principle.',
+          stats: 'Fermi-Dirac statistics',
+          ex: ['Electrons','Protons','Neutrons','Quarks (up, down, …)','Leptons (electron, muon, neutrinos, …)','Atoms with odd ½-integer total spin'],
+          role: ['Build atoms by stacking electron shells','Constitute the matter we are made of','Pauli pressure stabilises white dwarfs and neutron stars','Set the chemistry of the periodic table'] },
+    zh: { t: '费米子', spin: '自旋 · ½, ³⁄₂, ...',
+          body: '半整数自旋。两个相同的费米子不能占据同一个量子态——泡利不相容原理。',
+          stats: '费米—狄拉克统计',
+          ex: ['电子','质子','中子','夸克（上、下、……）','轻子（电子、μ 子、中微子、……）','总自旋为奇半整数的原子'],
+          role: ['通过堆叠电子壳层构造原子','构成「我们所是」的物质','泡利压强支撑白矮星与中子星','决定元素周期表的化学'] }
+  },
+  boson: {
+    en: { t: 'Bosons', spin: 'spin · 0, 1, 2, ...',
+          body: 'Integer spin. Identical bosons love to occupy the same state — and at low temperatures, they will.',
+          stats: 'Bose-Einstein statistics',
+          ex: ['Photons','W and Z bosons','Gluons','Higgs boson','Helium-4 atoms','Phonons (lattice vibration quanta)'],
+          role: ['Carry the fundamental forces','Enable lasers, superconductors, and Bose-Einstein condensates','Mediate interactions in the Standard Model','Permit macroscopic quantum coherence'] },
+    zh: { t: '玻色子', spin: '自旋 · 0, 1, 2, ...',
+          body: '整数自旋。相同玻色子「乐于」共占同一态——在低温下，它们会这样做。',
+          stats: '玻色—爱因斯坦统计',
+          ex: ['光子','W 与 Z 玻色子','胶子','希格斯玻色子','氦-4 原子','声子（晶格振动量子）'],
+          role: ['承载基本相互作用','使激光、超导、玻色—爱因斯坦凝聚成为可能','在标准模型中作为相互作用的媒介','允许宏观尺度的量子相干'] }
+  }
+};
+
+/* Module 5 — Standard Model cells. Layout in 4 generations × 4 rows + bosons column. */
+const SM = [
+  // Quarks (3 generations)
+  { type:'quark', gen:1, row:1, sym:'u', mass:'2.2 MeV', en:{name:'up'}, zh:{name:'上'} },
+  { type:'quark', gen:2, row:1, sym:'c', mass:'1.27 GeV', en:{name:'charm'}, zh:{name:'粲'} },
+  { type:'quark', gen:3, row:1, sym:'t', mass:'173 GeV', en:{name:'top'}, zh:{name:'顶'} },
+  { type:'gauge', sym:'g', mass:'0', en:{name:'gluon', tag:'strong'}, zh:{name:'胶子', tag:'强'} },
+  { type:'quark', gen:1, row:2, sym:'d', mass:'4.7 MeV', en:{name:'down'}, zh:{name:'下'} },
+  { type:'quark', gen:2, row:2, sym:'s', mass:'95 MeV', en:{name:'strange'}, zh:{name:'奇'} },
+  { type:'quark', gen:3, row:2, sym:'b', mass:'4.18 GeV', en:{name:'bottom'}, zh:{name:'底'} },
+  { type:'gauge', sym:'γ', mass:'0', en:{name:'photon', tag:'EM'}, zh:{name:'光子', tag:'电磁'} },
+  // Leptons
+  { type:'lepton', gen:1, row:3, sym:'e', mass:'0.511 MeV', en:{name:'electron'}, zh:{name:'电子'} },
+  { type:'lepton', gen:2, row:3, sym:'μ', mass:'106 MeV', en:{name:'muon'}, zh:{name:'μ 子'} },
+  { type:'lepton', gen:3, row:3, sym:'τ', mass:'1.78 GeV', en:{name:'tau'}, zh:{name:'τ 子'} },
+  { type:'gauge', sym:'Z', mass:'91 GeV', en:{name:'Z boson', tag:'weak'}, zh:{name:'Z 玻色子', tag:'弱'} },
+  { type:'lepton', gen:1, row:4, sym:'νₑ', mass:'< 1 eV', en:{name:'electron neutrino'}, zh:{name:'电子中微子'} },
+  { type:'lepton', gen:2, row:4, sym:'νμ', mass:'< 1 eV', en:{name:'muon neutrino'}, zh:{name:'μ 子中微子'} },
+  { type:'lepton', gen:3, row:4, sym:'ντ', mass:'< 1 eV', en:{name:'tau neutrino'}, zh:{name:'τ 子中微子'} },
+  { type:'gauge', sym:'W', mass:'80 GeV', en:{name:'W boson', tag:'weak'}, zh:{name:'W 玻色子', tag:'弱'} },
+  // Higgs (standalone)
+  { type:'scalar', sym:'H', mass:'125 GeV', en:{name:'Higgs boson', tag:'mass'}, zh:{name:'希格斯玻色子', tag:'质量'}, full: true }
+];
+const SM_NARRATIVE = {
+  en: `<p>Read down each column: three "generations" of progressively heavier quarks and leptons. Read across: the four force-carrier bosons sit on the right, and the Higgs at the very end. The first generation builds everything stable; the second and third are heavier, unstable copies that show up in cosmic rays, accelerators, and the early universe.</p><p>Every entry here is a <strong>quantum field</strong>; every observed particle is an excitation of one. Mass arises through the Higgs field for fermions and the W/Z bosons. Gravity is conspicuously absent — it remains the open frontier.</p>`,
+  zh: `<p>沿列向下读：三「代」越来越重的夸克与轻子。沿行向右读：四个力载体玻色子在右侧，希格斯在最末。第一代建造一切稳定的东西；第二、三代是更重、不稳定的副本，出现在宇宙射线、加速器与早期宇宙中。</p><p>这里每一项都是一个<strong>量子场</strong>；每一个观测到的粒子，是某个场的激发。费米子与 W/Z 玻色子通过希格斯场获得质量。引力醒目地缺席——它仍是敞开的前沿。</p>`
+};
+
+/* Module 6 — Exotic */
+const EXOTIC = [
+  { color:'#b58cff',
+    en: { scale: 'Stellar remnant', t: 'Neutron-star matter', body: 'A teaspoon weighs a billion tons. Electrons have been crushed into protons; nearly the whole object is a single giant nucleus held up by neutron degeneracy.', dens: '~10¹⁷ kg/m³', cond: 'gravity ~ 2 × 10¹¹ g' },
+    zh: { scale: '恒星遗迹', t: '中子星物质', body: '一勺重十亿吨。电子被压进质子；整颗星近乎一个由中子简并压撑住的巨型「核」。', dens: '约 10¹⁷ kg/m³', cond: '引力约 2 × 10¹¹ g' } },
+  { color:'#ff5cd6',
+    en: { scale: 'High-energy collider', t: 'Quark-gluon plasma', body: 'Above ~2 × 10¹² K, hadrons melt and quarks plus gluons move quasi-freely. Recreated for microseconds in heavy-ion collisions at RHIC and LHC.', dens: 'high-T limit', cond: 'T > 170 MeV' },
+    zh: { scale: '高能对撞', t: '夸克—胶子等离子体', body: '约 2 × 10¹² K 以上，强子「融化」，夸克与胶子近自由地运动。在 RHIC 与 LHC 重离子对撞中以微秒级时间被重建。', dens: '高温极限', cond: 'T > 170 MeV' } },
+  { color:'#5fefff',
+    en: { scale: 'Stellar remnant', t: 'White-dwarf degenerate matter', body: 'Carbon-oxygen plasma so dense that electron degeneracy pressure (Pauli, not heat) holds the star against gravity.', dens: '~10⁹ kg/m³', cond: 'M < 1.4 M☉' },
+    zh: { scale: '恒星遗迹', t: '白矮星简并物质', body: '碳—氧等离子体密度高到电子简并压（泡利，不是热）撑住星体抵抗引力。', dens: '约 10⁹ kg/m³', cond: 'M < 1.4 M☉' } },
+  { color:'#ff8c4d',
+    en: { scale: 'Cosmic-scale (hypothetical)', t: 'Dark matter', body: 'Five-sixths of the universe\'s gravitating mass is something we have not yet directly detected. Its rotation-curve and lensing fingerprints are robust; its particle identity is open.', dens: '~10⁻²⁵ kg/m³ avg', cond: 'non-baryonic' },
+    zh: { scale: '宇宙尺度（假说）', t: '暗物质', body: '宇宙引力质量的六分之五，是我们尚未直接探测到的什么。其在旋转曲线与引力透镜上的指纹稳健；其粒子身份仍开放。', dens: '约 10⁻²⁵ kg/m³（平均）', cond: '非重子' } },
+  { color:'#6dffb5',
+    en: { scale: 'Particle-physics', t: 'Antimatter', body: 'Each particle in the Standard Model has an antiparticle of opposite charge. Why our universe has so much more matter than antimatter (baryon asymmetry) is a major open question.', dens: 'lab-scale', cond: 'CP violation' },
+    zh: { scale: '粒子物理', t: '反物质', body: '标准模型中的每一种粒子都有一个电荷相反的反粒子。为何我们的宇宙物质远多于反物质（重子不对称），是一大悬而未决的问题。', dens: '实验室尺度', cond: 'CP 破坏' } },
+  { color:'#ffeb6e',
+    en: { scale: 'Hypothetical', t: 'Strange-quark matter', body: 'A speculative state in which up, down, and strange quarks together form a more stable configuration than ordinary nuclei. Possibly the true ground state of nuclear matter.', dens: '~nuclear', cond: 'speculative' },
+    zh: { scale: '假说', t: '奇异夸克物质', body: '一种思辨性的态：上、下、奇夸克一起组成比寻常原子核更稳定的构型。可能是核物质的真实基态。', dens: '约 核', cond: '思辨' } },
+  { color:'#ff5cd6',
+    en: { scale: 'Cosmological', t: 'Dark energy', body: 'A vacuum-like component driving accelerated cosmic expansion. Energy density ~70% of the universe; nature unknown — cosmological constant, quintessence, or a deeper modification of gravity.', dens: '~10⁻²⁷ kg/m³', cond: 'negative pressure' },
+    zh: { scale: '宇宙学', t: '暗能量', body: '一种类真空组分，驱动宇宙加速膨胀。能量密度约占宇宙 70%；本质未知——宇宙学常数、第五元素，或对引力的更深修正。', dens: '约 10⁻²⁷ kg/m³', cond: '负压' } },
+  { color:'#5fefff',
+    en: { scale: 'Engineered laboratory', t: 'Time crystal', body: 'A many-body system that breaks discrete time-translation symmetry — its lowest-energy state oscillates in time. First realised in 2017.', dens: 'lab-scale', cond: 'periodic drive' },
+    zh: { scale: '工程实验室', t: '时间晶体', body: '一种多体系统，破缺了离散时间平移对称性——其最低能态在时间上震荡。2017 年首次实现。', dens: '实验室尺度', cond: '周期驱动' } }
+];
+
+/* Module 7 — Symmetry & phase transitions. Each card has a "before/after" mini visualisation. */
+const SYM = [
+  { en: { t: 'Crystallisation', before: 'isotropic liquid', after: 'lattice with chosen orientation', body: 'Liquid is symmetric under any rotation. Once frozen, it picks a particular crystal orientation — the symmetry is lost in any individual sample, but the set of all possible solids restores it.', ex: 'Water → ice; carbon → diamond' },
+    zh: { t: '结晶', before: '各向同性液体', after: '挑出方向的晶格', body: '液体对任意旋转皆对称。一旦冻结，它挑出某一晶向——对任一具体样品而言对称已破缺，但「所有可能的固体」之集合又把对称还原。', ex: '水 → 冰；碳 → 金刚石' } },
+  { en: { t: 'Magnetisation', before: 'random spins', after: 'aligned spins', body: 'Above the Curie point, electron spins point every which way. Cool through it and they pick a direction — and the metal becomes magnetic. The choice was free; the broken symmetry is rotational.', ex: 'Iron, nickel, cobalt' },
+    zh: { t: '磁化', before: '随机自旋', after: '同向自旋', body: '居里点以上，电子自旋朝向四面八方。冷过它们就选出一个方向——金属由此具有磁性。选择本是自由的；被破缺的对称是旋转对称。', ex: '铁、镍、钴' } },
+  { en: { t: 'Superconductive transition', before: 'normal metal', after: 'condensate of Cooper pairs', body: 'Below Tc, electrons pair via lattice phonons and condense into a single phase-coherent macroscopic wavefunction. Electromagnetic gauge symmetry is "broken" inside the superconductor.', ex: 'Mercury (1911), MgB₂, cuprates' },
+    zh: { t: '超导相变', before: '常规金属', after: '库珀对凝聚', body: '低于 Tc，电子通过晶格声子配对，凝聚为一个相相干的宏观波函数。在超导体内部，电磁规范对称性被「破缺」。', ex: '汞（1911）、MgB₂、铜氧化物' } },
+  { en: { t: 'Higgs mechanism', before: 'massless gauge fields', after: 'massive W, Z; massless photon', body: 'In the very early universe, the electroweak symmetry was unbroken. The Higgs field then "switched on", giving the W and Z bosons mass and leaving the photon massless. The Standard Model leans on this.', ex: 'T < ~10¹⁵ K' },
+    zh: { t: '希格斯机制', before: '无质量规范场', after: '有质量的 W、Z；无质量的光子', body: '极早期宇宙中，电弱对称性未被破缺。希格斯场随后「开启」，把质量赋予 W 与 Z 玻色子，让光子保持无质量。标准模型就建立在这上面。', ex: 'T < 约 10¹⁵ K' } },
+  { en: { t: 'Critical phenomena', before: 'phase A', after: 'phase B', body: 'At a continuous (second-order) transition, fluctuations occur at every length scale and the system loses any preferred unit. Many systems with very different microphysics share identical critical exponents — universality.', ex: 'Ising model, water at 374 °C / 22 MPa' },
+    zh: { t: '临界现象', before: '相 A', after: '相 B', body: '在连续（二阶）相变处，各尺度上的涨落同时发生，系统失去任何优先长度。许多微观物理截然不同的系统，却共享同样的临界指数——普适性。', ex: '伊辛模型；374°C / 22 MPa 的水' } },
+  { en: { t: 'Nematic transition', before: 'isotropic', after: 'aligned but unpositioned', body: 'Liquid crystals can pick a direction (rotational symmetry breaks) without picking a position (translational symmetry intact). The technology of every flat-screen display rests on this in-between regime.', ex: 'LCDs, biological membranes' },
+    zh: { t: '向列相变', before: '各向同性', after: '取向有序，位置无序', body: '液晶可以挑出方向（旋转对称破缺）而不挑出位置（平移对称保持）。每一块平板显示屏的技术都依赖这一「中间格局」。', ex: '液晶屏、生物膜' } }
+];
+
+/* Module 8 — Information & emergence */
+const INFO = [
+  { en: { num: '01', t: 'Boltzmann entropy', formula: 'S = kB · ln Ω', body: 'Entropy counts the number of micro-arrangements compatible with what we measure macroscopically. Disorder is not a metaphor — it is a logarithm of possibility.' },
+    zh: { num: '01', t: '玻尔兹曼熵', formula: 'S = kB · ln Ω', body: '熵计数与宏观测量相容的微观排布数。「无序」不是比喻——它是「可能性」的对数。' } },
+  { en: { num: '02', t: 'Shannon information', formula: 'H = − Σ p log p', body: 'A different field, identical mathematics. The bit emerged as the natural unit of "surprise" or "uncertainty." Modern physics treats Shannon information and Boltzmann entropy as the same quantity.' },
+    zh: { num: '02', t: '香农信息', formula: 'H = − Σ p log p', body: '不同领域，同样的数学。比特作为「惊讶度」或「不确定度」的自然单位出现。现代物理把香农信息与玻尔兹曼熵视作同一量。' } },
+  { en: { num: '03', t: 'Landauer principle', formula: 'E ≥ kB·T·ln 2', body: 'Erasing one bit of information demands at least this much heat dissipation. Computation is physical; computers run into the second law from below.' },
+    zh: { num: '03', t: '兰道尔原理', formula: 'E ≥ kB·T·ln 2', body: '擦除一个比特至少要这样多的热耗散。计算是物理的；计算机从下面撞向第二定律。' } },
+  { en: { num: '04', t: 'Bekenstein–Hawking entropy', formula: 'S = A · c³ / (4 ℏ G)', body: 'A black hole\'s entropy scales with its surface area, not its volume. This single equation hints that the deepest description of matter may live on lower-dimensional surfaces — the holographic principle.' },
+    zh: { num: '04', t: '贝肯斯坦—霍金熵', formula: 'S = A · c³ / (4 ℏ G)', body: '黑洞的熵随表面积增长，而不是体积。这个公式暗示物质最深层的描述可能住在更低维度的表面上——全息原理。' } },
+  { en: { num: '05', t: 'Self-organisation', formula: 'order ↔ flux', body: 'Open systems through which energy flows can spontaneously generate order: convection cells in a heated fluid, life on a star-warmed planet, neural patterns in a heated brain. The arrow of time is also the arrow of complexity.' },
+    zh: { num: '05', t: '自组织', formula: '秩序 ↔ 通量', body: '能量穿过的开放系统会自发生成秩序：被加热流体中的对流胞、被恒星温暖星球上的生命、被加热大脑中的神经模式。时间之箭也是复杂性之箭。' } }
+];
+
+/* Module 9 — Cosmological evolution */
+const COSMO = [
+  { color:'#ff5cd6',
+    en: { when: '0 — 10⁻⁴³ s', t: 'Planck epoch', body: 'All four forces unified. Quantum gravity dominates; the laws as we know them break down.', m: 'Pre-matter quantum geometry' },
+    zh: { when: '0 — 10⁻⁴³ 秒', t: '普朗克时期', body: '四种力统一。量子引力主导；我们所知的规律失效。', m: '前物质的量子几何' } },
+  { color:'#ff8c4d',
+    en: { when: '10⁻³⁶ — 10⁻³² s', t: 'Inflation', body: 'A hypothesised exponential expansion smooths the universe and seeds the density fluctuations that later become galaxies.', m: 'Inflaton field energy' },
+    zh: { when: '10⁻³⁶ — 10⁻³² 秒', t: '暴胀', body: '一段假设的指数膨胀，把宇宙抹匀，并播下后来成为星系的密度涨落。', m: '暴胀子场能量' } },
+  { color:'#ffeb6e',
+    en: { when: '10⁻⁶ — 10⁻⁴ s', t: 'Quark epoch', body: 'Quarks and gluons free; quark-gluon plasma fills the universe. Eventually they confine into hadrons.', m: 'Quark-gluon plasma' },
+    zh: { when: '10⁻⁶ — 10⁻⁴ 秒', t: '夸克时期', body: '夸克与胶子自由；夸克—胶子等离子体充满宇宙。它们最终被禁闭为强子。', m: '夸克—胶子等离子体' } },
+  { color:'#6dffb5',
+    en: { when: '1 s — 3 min', t: 'Nucleosynthesis', body: 'The first nuclei form: hydrogen, helium, traces of lithium. The chemistry of the cosmos is set for ~100 million years.', m: 'Light nuclei in plasma' },
+    zh: { when: '1 秒 — 3 分钟', t: '太初核合成', body: '最早的核形成：氢、氦、少量锂。宇宙化学就此被设定大约一亿年。', m: '等离子体中的轻核' } },
+  { color:'#5fefff',
+    en: { when: '~380,000 yr', t: 'Recombination', body: 'Plasma cools enough for electrons to bind to nuclei. The universe becomes transparent; the cosmic microwave background departs on its journey.', m: 'Neutral atoms' },
+    zh: { when: '约 38 万年', t: '复合', body: '等离子体冷到电子能与原子核结合。宇宙变透明；宇宙微波背景由此启程。', m: '中性原子' } },
+  { color:'#b58cff',
+    en: { when: '~100 — 200 Myr', t: 'First stars', body: 'Gravity collapses the densest hydrogen-helium clouds into the first generation of stars. Fusion makes the first heavier elements.', m: 'Stellar plasma' },
+    zh: { when: '约 1–2 亿年', t: '第一代恒星', body: '引力把最致密的氢氦云塌缩为第一代恒星。聚变锻造最早的重元素。', m: '恒星等离子体' } },
+  { color:'#ff5cd6',
+    en: { when: '~Gyr scale', t: 'Heavy elements', body: 'Massive stars die in supernovae, scattering carbon, oxygen, iron, gold across interstellar space. Later generations of stars and planets are built from this enriched dust.', m: 'Stardust' },
+    zh: { when: '约 数十亿年', t: '重元素', body: '大质量恒星以超新星方式死亡，把碳、氧、铁、金播洒到星际空间。后续世代的恒星与行星，是用这「被充实过的」尘埃建造的。', m: '星尘' } },
+  { color:'#ff8c4d',
+    en: { when: '~9 Gyr', t: 'Solar system', body: 'A spinning disk of gas and dust collapses into the sun, eight planets, and a few hundred named smaller bodies. Earth differentiates: iron core, silicate mantle, water surface.', m: 'Planetary matter' },
+    zh: { when: '约 90 亿年后', t: '太阳系', body: '一个旋转的气尘盘塌缩为太阳、八颗行星和几百个具名小天体。地球分化：铁核、硅酸盐地幔、水的表面。', m: '行星物质' } },
+  { color:'#6dffb5',
+    en: { when: '~10.4 Gyr', t: 'Life', body: 'Self-replicating chemistry begins on at least one warm wet rock. Matter becomes able to model itself.', m: 'Biological matter' },
+    zh: { when: '约 104 亿年后', t: '生命', body: '至少在一颗温暖湿润的岩石上，自我复制的化学开启。物质开始能够「为自己建模」。', m: '生物物质' } },
+  { color:'#5fefff',
+    en: { when: '~13.8 Gyr (now)', t: 'Mind', body: 'A subset of biological matter develops nervous systems, language, mathematics, and asks what kind of state of matter it itself is.', m: 'Neural matter' },
+    zh: { when: '约 138 亿年（现在）', t: '心灵', body: '生物物质中的一部分发展出神经系统、语言、数学，并问起它自己是什么样的物质态。', m: '神经物质' } }
+];
+
+/* Module 10 — Future matter */
+const FUTURE = [
+  { en: { horizon: '2030s — 2040s', t: 'Fusion energy at scale', body: 'Magnetic and inertial confinement reactors approach net-positive operating regimes. The atlas\'s "fourth state" becomes a power source rather than a curiosity.', promise: 'A star, on a leash.' },
+    zh: { horizon: '2030 — 2040 年代', t: '规模化聚变能', body: '磁约束与惯性约束反应堆接近净正能量运行格局。图谱里的「第四态」从奇观变成电源。', promise: '一颗被牵在缰绳上的恒星。' } },
+  { en: { horizon: 'now → century', t: 'Quantum computers', body: 'Matter itself becomes a substrate for computation: superconducting qubits, trapped ions, photonic networks, topological qubits. Each works because of a different exotic state.', promise: 'Computation that respects the structure of nature.' },
+    zh: { horizon: '现在 → 一个世纪', t: '量子计算机', body: '物质本身成为计算的载体：超导量子比特、囚禁离子、光子网络、拓扑量子比特。每一种都依赖不同的奇异态。', promise: '尊重自然结构的计算。' } },
+  { en: { horizon: 'now → 2050', t: 'Programmable metamaterials', body: 'Engineered structures with bespoke optical, mechanical, and acoustic properties — including negative refractive index and acoustic invisibility. The material ceases to be a given.', promise: 'A material is a programme, not a fact.' },
+    zh: { horizon: '现在 → 2050', t: '可编程超材料', body: '具有定制光学、力学、声学性质（含负折射率与声学隐身）的工程结构。「材料」不再是先决条件。', promise: '一种材料，是程序，而非事实。' } },
+  { en: { horizon: '2030 → ?', t: 'Room-temperature superconductors', body: 'A regime that would let electricity travel without loss at ordinary temperature. Hydride compounds at extreme pressures are tantalising — but high-profile false claims have rightly raised the verification bar.', promise: 'A grid without dissipation.' },
+    zh: { horizon: '2030 → ?', t: '室温超导体', body: '一种格局：电力在常温下可以无损耗传输。极高压下的氢化物令人期待——但若干高调假宣称已经合理地把验证门槛抬高。', promise: '无耗散的电网。' } },
+  { en: { horizon: '2030 → ?', t: 'Atomically precise manufacturing', body: 'Atom-by-atom assembly of materials and devices via scanning probes, DNA origami, and self-assembling molecular machines. The boundary between chemistry and engineering blurs.', promise: 'Edit-by-atom matter.' },
+    zh: { horizon: '2030 → ?', t: '原子精确制造', body: '通过扫描探针、DNA 折纸与自组装分子机器，原子一个一个地组装材料与器件。化学与工程的边界变得模糊。', promise: '逐原子可编辑的物质。' } },
+  { en: { horizon: 'speculative', t: 'Direct mass–energy access', body: 'Antimatter storage, advanced fusion, perhaps eventually controlled mass–energy interconversion at usable rates. Long-horizon, governance-heavy.', promise: 'Civilisations that no longer beg the universe for fuel.' },
+    zh: { horizon: '思辨', t: '直接质量—能量获取', body: '反物质储存、先进聚变，也许最终是可用速率下的受控质能互换。长时间尺度，治理负担极大。', promise: '不再向宇宙乞求燃料的文明。' } }
+];
+
+/* Synthesizer dimensions */
+const DIMS = [
+  { id: 'temp', en: 'Temperature', zh: '温度',
+    options: [
+      { id: 'nano', en: '< 1 mK', zh: '< 1 mK' },
+      { id: 'cryo', en: '< 100 K', zh: '< 100 K' },
+      { id: 'room', en: 'Room (300 K)', zh: '常温（300 K）' },
+      { id: 'hot', en: '10⁴ — 10⁶ K', zh: '10⁴ — 10⁶ K' },
+      { id: 'fusion', en: '> 10⁷ K', zh: '> 10⁷ K' },
+      { id: 'qgp', en: '> 10¹² K', zh: '> 10¹² K' }
+    ] },
+  { id: 'density', en: 'Density / Pressure', zh: '密度 / 压强',
+    options: [
+      { id: 'vacuum', en: 'Near vacuum', zh: '近真空' },
+      { id: 'gas', en: 'Gas (~atm)', zh: '气体（约 大气）' },
+      { id: 'liquid', en: 'Liquid', zh: '液体' },
+      { id: 'solid', en: 'Solid', zh: '固体' },
+      { id: 'extreme', en: 'Extreme (white-dwarf)', zh: '极端（白矮星）' },
+      { id: 'nuclear', en: 'Nuclear (neutron-star)', zh: '核（中子星）' }
+    ] },
+  { id: 'energy', en: 'Energy scale', zh: '能量尺度',
+    options: [
+      { id: 'classical', en: 'Classical', zh: '经典' },
+      { id: 'quantum', en: 'Quantum', zh: '量子' },
+      { id: 'relativistic', en: 'Relativistic', zh: '相对论' },
+      { id: 'planck', en: 'Planck-scale', zh: '普朗克尺度' }
+    ] },
+  { id: 'coherence', en: 'Quantum coherence', zh: '量子相干',
+    options: [
+      { id: 'low', en: 'Low (decohered)', zh: '低（已退相干）' },
+      { id: 'medium', en: 'Medium', zh: '中' },
+      { id: 'high', en: 'High', zh: '高' }
+    ] },
+  { id: 'stat', en: 'Dominant statistics', zh: '主导统计',
+    options: [
+      { id: 'classical', en: 'Maxwell-Boltzmann', zh: '麦克斯韦—玻尔兹曼' },
+      { id: 'fermi', en: 'Fermi-Dirac', zh: '费米—狄拉克' },
+      { id: 'bose', en: 'Bose-Einstein', zh: '玻色—爱因斯坦' }
+    ] },
+  { id: 'sym', en: 'Symmetry', zh: '对称',
+    options: [
+      { id: 'unbroken', en: 'Unbroken', zh: '未破缺' },
+      { id: 'partial', en: 'Partially broken', zh: '部分破缺' },
+      { id: 'broken', en: 'Broken (ordered)', zh: '已破缺（有序）' }
+    ] }
+];
+
+/* Synthesis rules — pattern-match to a "verdict" + summary + examples */
+function synthesize(s, lang) {
+  if (!s.temp || !s.density || !s.energy || !s.coherence || !s.stat || !s.sym) return null;
+
+  // Determine main verdict: priority order
+  let verdictId = 'unspecified';
+  if (s.temp === 'qgp') verdictId = 'qgp';
+  else if (s.density === 'nuclear') verdictId = 'neutron';
+  else if (s.density === 'extreme' && s.stat === 'fermi') verdictId = 'whiteDwarf';
+  else if (s.temp === 'fusion' || (s.temp === 'hot' && s.density !== 'vacuum')) verdictId = 'plasma';
+  else if (s.temp === 'nano' && s.stat === 'bose' && s.coherence === 'high') verdictId = 'bec';
+  else if (s.temp === 'cryo' && s.stat === 'fermi' && s.coherence === 'high' && s.sym === 'broken') verdictId = 'superc';
+  else if (s.temp === 'cryo' && s.stat === 'bose' && s.coherence === 'high') verdictId = 'superf';
+  else if (s.density === 'solid' && s.sym === 'broken') verdictId = 'crystal';
+  else if (s.density === 'solid') verdictId = 'amorphous';
+  else if (s.density === 'liquid') verdictId = 'liquid';
+  else if (s.density === 'gas' && s.temp === 'room') verdictId = 'idealGas';
+  else if (s.density === 'vacuum' && s.energy === 'planck') verdictId = 'planckVacuum';
+  else if (s.density === 'vacuum') verdictId = 'vacuum';
+  else verdictId = 'mixed';
+
+  const verdicts = {
+    en: {
+      qgp: { v: 'Quark-gluon plasma',
+             s: 'Above ~2 × 10¹² K, hadrons "melt": quarks and gluons move quasi-freely. The universe was in this state for the first microseconds; modern colliders recreate it for fleeting instants.',
+             ex: ['Early universe (10⁻⁶ — 10⁻⁴ s)', 'RHIC / LHC heavy-ion collisions'] },
+      neutron: { v: 'Neutron-star matter',
+             s: 'Density approaching that of an atomic nucleus, gravity strong enough to crush electrons into protons. Most of the object is one giant nucleus held up by neutron degeneracy pressure.',
+             ex: ['Pulsar interiors', 'Magnetar surface layers', 'Inside merging neutron stars (kilonovae)'] },
+      whiteDwarf: { v: 'Electron-degenerate matter',
+             s: 'A Fermi-degenerate plasma of nuclei and electrons. Pressure comes from Pauli exclusion, not heat — the star can cool indefinitely without contracting.',
+             ex: ['White-dwarf interiors', 'Cores of low-mass stars near the end'] },
+      plasma: { v: 'Plasma',
+             s: 'Atoms ionised; nuclei and free electrons move independently. Conducts electricity, glows, responds to magnetic fields. Most of the visible universe — every star — sits here.',
+             ex: ['Solar plasma & corona', 'Lightning channels', 'Tokamak fusion plasma', 'HII regions in nebulae'] },
+      bec: { v: 'Bose-Einstein condensate',
+             s: 'A dilute gas of bosons cooled until thousands of atoms occupy the lowest quantum state at once. The system behaves as one coherent matter wave; macroscopic quantum mechanics becomes visible.',
+             ex: ['⁸⁷Rb / ²³Na BECs in optical traps', 'Polariton condensates in microcavities'] },
+      superc: { v: 'Superconductor (Cooper-paired electrons)',
+             s: 'Below the critical temperature, electrons pair via lattice phonons and condense; current flows with zero resistance and external magnetic fields are expelled.',
+             ex: ['Conventional superconductors (Hg, Pb, Nb)', 'Cuprate high-Tc materials', 'Most quantum-computing qubit substrates'] },
+      superf: { v: 'Superfluid',
+             s: 'A bosonic fluid that flows with zero viscosity, climbs container walls, and can transmit a "second sound" wave of pure thermal disturbance.',
+             ex: ['Helium-4 below 2.17 K', 'Helium-3 below 2.6 mK (paired-fermion superfluid)'] },
+      crystal: { v: 'Crystalline solid',
+             s: 'Atoms locked in a periodic lattice with chosen orientation. The continuous translational and rotational symmetries of the parent liquid are spontaneously broken.',
+             ex: ['Salt, silicon, diamond', 'Iron, copper at room temperature', 'Most rocks, most semiconductors'] },
+      amorphous: { v: 'Amorphous / disordered solid',
+             s: 'A solid without long-range periodic order. Mechanically rigid like a crystal, but structurally closer to a frozen liquid.',
+             ex: ['Window glass', 'Polymers, plastics', 'Metallic glasses'] },
+      liquid: { v: 'Liquid',
+             s: 'Atoms slide past one another; density similar to a solid, no lattice. Volume is fixed by pressure; shape conforms to container.',
+             ex: ['Water, ethanol', 'Liquid metals (mercury, gallium)', 'Magma'] },
+      idealGas: { v: 'Classical gas',
+             s: 'Atoms or molecules in long free flight, separated by many diameters; density 1000× lower than the corresponding liquid; obeys Maxwell-Boltzmann statistics to a good approximation.',
+             ex: ['Air at sea level', 'Helium at room temperature', 'Steam'] },
+      planckVacuum: { v: 'Quantum-gravitational vacuum',
+             s: 'At the Planck scale the very notions of space, time, and "particle" are expected to dissolve. No empirically tested theory yet describes this regime.',
+             ex: ['Pre-inflation cosmology (speculative)', 'Black-hole singularities (speculative)'] },
+      vacuum: { v: 'Quantum vacuum',
+             s: 'Even "empty" space contains zero-point fluctuations of every quantum field. The vacuum has measurable energy, supports the Casimir effect, and is the ground state from which everything else is excited.',
+             ex: ['Interstellar space', 'Inside an ultra-high-vacuum chamber', 'The Casimir gap between two close mirrors'] },
+      mixed: { v: 'A mixed regime',
+             s: 'Your selection sits between archetypes — many real systems do. The pressures of each chosen dimension still apply, but the resulting state often has a less iconic textbook name.',
+             ex: ['Glassy electrolytes', 'Warm dense matter (planetary cores)', 'Strongly correlated electron fluids'] }
+    },
+    zh: {
+      qgp: { v: '夸克—胶子等离子体',
+             s: '约 2 × 10¹² K 以上，强子「融化」：夸克与胶子近自由运动。宇宙最初的几微秒就处于此态；现代对撞机能在转瞬间重建它。',
+             ex: ['早期宇宙（10⁻⁶ — 10⁻⁴ 秒）', 'RHIC / LHC 重离子对撞'] },
+      neutron: { v: '中子星物质',
+             s: '密度接近原子核；引力之强把电子压进质子。整颗星近乎一个由中子简并压撑住的巨型「核」。',
+             ex: ['脉冲星内部', '磁星表层', '中子星合并（千新星）内部'] },
+      whiteDwarf: { v: '电子简并物质',
+             s: '由核与电子组成的费米简并等离子体。压强来自泡利不相容，而非热——恒星可无限冷却而不收缩。',
+             ex: ['白矮星内部', '低质量恒星末期的核'] },
+      plasma: { v: '等离子体',
+             s: '原子已电离；核与自由电子独立运动。导电、发光、响应磁场。可见宇宙的大多数——每一颗恒星——都坐在这里。',
+             ex: ['太阳等离子体与日冕', '闪电通道', '托卡马克聚变等离子体', '星云中的 HII 区'] },
+      bec: { v: '玻色—爱因斯坦凝聚',
+             s: '稀薄玻色子气体被冷到数千原子同时占据最低量子态。系统作为单一相干物质波运行；宏观量子力学得以可见。',
+             ex: ['光阱中的 ⁸⁷Rb / ²³Na BEC', '微腔中的极化激元凝聚'] },
+      superc: { v: '超导体（库珀对凝聚）',
+             s: '低于临界温度，电子通过晶格声子配对并凝聚；电流以严格零电阻流动，外磁场被排出。',
+             ex: ['常规超导体（汞、铅、铌）', '铜氧化物高温超导', '多数量子计算量子比特的载体'] },
+      superf: { v: '超流',
+             s: '一种玻色流体：以零粘度流动，可爬上容器壁，并能传播纯热扰动的「第二声」。',
+             ex: ['2.17 K 以下的氦-4', '2.6 mK 以下的氦-3（配对费米超流）'] },
+      crystal: { v: '晶体固体',
+             s: '原子被锁在挑出方向的周期晶格中。母液的连续平移与旋转对称性被自发破缺。',
+             ex: ['盐、硅、金刚石', '常温下的铁、铜', '大多数岩石与半导体'] },
+      amorphous: { v: '非晶 / 失序固体',
+             s: '没有长程周期有序的固体。力学上像晶体一样刚，但结构上更接近一种被冻住的液体。',
+             ex: ['窗户玻璃', '聚合物、塑料', '金属玻璃'] },
+      liquid: { v: '液体',
+             s: '原子彼此滑过；密度近似固体，无晶格。体积由压强决定，形状随容器。',
+             ex: ['水、乙醇', '液态金属（汞、镓）', '岩浆'] },
+      idealGas: { v: '经典气体',
+             s: '原子或分子在长程自由飞行，间距以直径数量计；密度比液体低约千倍；很好地服从麦克斯韦—玻尔兹曼统计。',
+             ex: ['海平面空气', '常温的氦气', '水蒸气'] },
+      planckVacuum: { v: '量子引力真空',
+             s: '在普朗克尺度上，连「空间」「时间」「粒子」的概念都预期会瓦解。尚无经验验证的理论可描述这一格局。',
+             ex: ['前暴胀宇宙学（思辨）', '黑洞奇点（思辨）'] },
+      vacuum: { v: '量子真空',
+             s: '即使是「空」空间也含每个量子场的零点涨落。真空具有可测能量，承载卡西米尔效应，并是其余一切被激发出的基态。',
+             ex: ['星际空间', '超高真空腔体内部', '两面相近镜面之间的卡西米尔间隙'] },
+      mixed: { v: '一个混合的格局',
+             s: '你的选择处在几种原型之间——许多真实系统正是如此。各维度的压力仍在起作用，但合成出的态往往没有教科书式的名字。',
+             ex: ['玻璃态电解质', '暖致密物质（行星核）', '强关联电子流体'] }
+    }
+  };
+  const v = verdicts[lang][verdictId];
+
+  // Add a few qualifiers based on selections
+  const extras = [];
+  if (s.coherence === 'high' && verdictId !== 'bec' && verdictId !== 'superc' && verdictId !== 'superf') {
+    extras.push(lang === 'en' ? 'Quantum coherence is high — expect interference and entanglement to be observable.' : '量子相干高——可期观测到干涉与纠缠。');
+  }
+  if (s.energy === 'planck') {
+    extras.push(lang === 'en' ? 'At Planck-scale energy the field-theoretic description itself is expected to break down.' : '在普朗克尺度能量上，场论描述本身预计会失效。');
+  }
+  if (s.energy === 'relativistic' && verdictId !== 'plasma' && verdictId !== 'qgp') {
+    extras.push(lang === 'en' ? 'Relativistic kinematics matters — particle creation and annihilation are not negligible.' : '相对论运动学起作用——粒子的产生与湮灭不可忽略。');
+  }
+  if (s.sym === 'unbroken' && verdictId === 'crystal') {
+    extras.push(lang === 'en' ? 'Note: a crystalline state with unbroken symmetry is contradictory; consider amorphous or liquid instead.' : '注意：「未破缺」的晶体本身矛盾——应考虑非晶或液体。');
+  }
+
+  return {
+    verdict: v.v,
+    summary: v.s + (extras.length ? ' ' + extras.join(' ') : ''),
+    examples: v.ex
+  };
+}
+
+/* Glossary */
+const GLOSSARY = [
+  { en: { t: 'Plasma', d: 'A hot, electrically conductive state of matter in which atoms have lost their electrons; the most common state of visible matter in the universe.' },
+    zh: { t: '等离子体', d: '高温、可导电的物质态：原子已失去电子；可见宇宙中最常见的物质态。' } },
+  { en: { t: 'Bose-Einstein condensate', d: 'A dilute gas of bosons cooled to nanokelvin temperatures, where thousands of atoms occupy the lowest quantum state simultaneously.' },
+    zh: { t: '玻色—爱因斯坦凝聚', d: '冷至纳开尔文的稀薄玻色子气体，数千原子同时占据最低量子态。' } },
+  { en: { t: 'Fermion', d: 'A particle with half-integer spin obeying Fermi-Dirac statistics; subject to the Pauli exclusion principle. Quarks, leptons, atoms with odd ½-integer total spin.' },
+    zh: { t: '费米子', d: '半整数自旋的粒子，服从费米—狄拉克统计；受泡利不相容支配。夸克、轻子、奇半整数总自旋的原子。' } },
+  { en: { t: 'Boson', d: 'A particle with integer spin obeying Bose-Einstein statistics; identical bosons can share quantum states. Photons, gluons, W/Z, Higgs, helium-4.' },
+    zh: { t: '玻色子', d: '整数自旋的粒子，服从玻色—爱因斯坦统计；相同玻色子可共占量子态。光子、胶子、W/Z、希格斯、氦-4。' } },
+  { en: { t: 'Quantum field', d: 'The fundamental object of modern physics; a fluctuating "value field" defined at every spacetime point. Particles are localised, quantised excitations of the field.' },
+    zh: { t: '量子场', d: '现代物理的基本对象；在每一时空点上定义的涨落「值场」。粒子是该场局域化、量子化的激发。' } },
+  { en: { t: 'Phase transition', d: 'A qualitative change of state of a many-body system as a control parameter (typically temperature or pressure) is varied. May be continuous (second-order) or discontinuous (first-order).' },
+    zh: { t: '相变', d: '多体系统在控制参数（通常是温度或压强）变化时的态的定性变化。可连续（二阶）或不连续（一阶）。' } },
+  { en: { t: 'Symmetry breaking', d: 'A situation in which the laws of a theory possess a symmetry that the actual ground state does not. Magnets, superconductors, and the Higgs all illustrate this.' },
+    zh: { t: '对称性破缺', d: '一种情形：理论的规律具有某对称，而实际基态没有。磁体、超导体、希格斯皆为例。' } },
+  { en: { t: 'Entropy', d: 'A measure of the number of microstates compatible with a given macrostate. The thermodynamic and information-theoretic definitions are mathematically identical.' },
+    zh: { t: '熵', d: '与给定宏观态相容的微观态数的度量。热力学与信息论两种定义在数学上等价。' } },
+  { en: { t: 'Degenerate matter', d: 'Matter so dense that its pressure comes primarily from Pauli exclusion (for fermions) rather than thermal motion. White dwarfs and neutron stars.' },
+    zh: { t: '简并物质', d: '密度高到主要由泡利不相容（对费米子）而非热运动提供压强的物质。白矮星与中子星。' } },
+  { en: { t: 'Standard Model', d: 'The current quantum-field theory of the electromagnetic, weak, and strong forces and the matter particles they act on. Twelve fermions, four gauge bosons, one scalar (Higgs).' },
+    zh: { t: '标准模型', d: '当代关于电磁、弱、强相互作用与其物质粒子的量子场论。十二费米子、四规范玻色子、一标量（希格斯）。' } },
+  { en: { t: 'Higgs mechanism', d: 'The process by which the Higgs field, switching on in the early universe, gave the W and Z bosons (and Standard Model fermions) their mass while leaving the photon massless.' },
+    zh: { t: '希格斯机制', d: '一个过程：早期宇宙中希格斯场开启，赋予 W 与 Z 玻色子（及标准模型费米子）质量，同时让光子保持无质量。' } },
+  { en: { t: 'Holographic principle', d: 'A conjecture that the information content of a region of space is bounded by the area of its boundary, not its volume — a hint that gravity may be emergent.' },
+    zh: { t: '全息原理', d: '一个猜想：一片空间的信息含量由其边界面积——而非体积——所界定。暗示引力可能是涌现的。' } }
+];
+
+/* FAQ */
+const FAQS = [
+  { en: { q: 'Why is plasma the most common state of visible matter?',
+          a: 'Because every star is plasma, and stars contain almost all the visible mass in the universe. The cool solid-and-liquid worlds we live on are statistically rare.' },
+    zh: { q: '为何等离子体是可见物质中最常见的态？',
+          a: '因为每一颗恒星都是等离子体，而恒星几乎包含了宇宙中所有的可见质量。我们生活其上的冷固体—液体世界，统计上其实罕见。' } },
+  { en: { q: 'What does "matter is field excitation" actually mean?',
+          a: 'In quantum field theory, the truly fundamental objects are continuous fields filling spacetime. Asking "where is the electron?" is asking where the electron field is currently in an excited rather than ground configuration. A particle is the localised quantum of a field, not a tiny billiard ball.' },
+    zh: { q: '「物质是场的激发」到底意味着什么？',
+          a: '在量子场论中，真正的基本对象是充满时空的连续场。问「电子在哪？」其实是在问「电子场现在在哪里处于激发态而非基态？」一个粒子是某个场的局域量子，而不是一颗小台球。' } },
+  { en: { q: 'Is dark matter real or just a placeholder?',
+          a: 'Real, in the sense that several independent observations — galactic rotation curves, gravitational lensing, the cosmic microwave background, large-scale structure — all require some non-luminous gravitating substance. Whether it is a particle, modified gravity, or something else is genuinely unsettled.' },
+    zh: { q: '暗物质是真实的，还是只是占位符？',
+          a: '是真实的——多种独立观测（星系自转曲线、引力透镜、宇宙微波背景、大尺度结构）都需要某种不发光的、有引力的「东西」。它究竟是粒子、修正引力、还是别的，仍真切地未定。' } },
+  { en: { q: 'Why do quantum effects only matter at low temperature?',
+          a: 'Because at higher temperature, thermal energy ~kBT exceeds the level spacings of the system, and decoherence destroys quantum correlations faster than they can build. Cooling enlarges the regime in which quantum coherence survives long enough to drive collective behaviour.' },
+    zh: { q: '为何只有低温下量子效应才显著？',
+          a: '因为温度更高时，热能 ~kBT 超过系统的能级间距，退相干破坏量子关联的速度，比相干能建起的速度更快。冷却扩大量子相干能存活足够久、以驱动集体行为的格局。' } },
+  { en: { q: 'What does the "AI layer" actually do here?',
+          a: 'Less than the marketing words suggest. The Reality Synthesizer is not a remote LLM; it is a local rule-based table that maps your six selections to a paragraph and a list of examples. We chose this on purpose: a static atlas should not depend on someone\'s API key.' },
+    zh: { q: '这里的「AI 层」实际做了什么？',
+          a: '比市场词面所暗示的要少。「实在合成器」不是远端 LLM；它是一张本地、基于规则的表，把你的六个选择映射到一段文字与一组示例。我们有意如此：一份静态图谱不应依赖某人的 API key。' } },
+  { en: { q: 'Why include philosophy in a physics atlas?',
+          a: 'Because the move from "matter as substance" to "matter as organised energy" is itself a philosophical reframing as much as a physical one. Pretending physics has no metaphysics has historically led to bad physics; pretending it is only metaphysics has led to bad philosophy. Both are best held lightly.' },
+    zh: { q: '一份物理图谱为何要谈哲学？',
+          a: '因为从「物质即物」到「物质即被组织的能量」的转变，本身既是物理学的重述，也是哲学上的重述。装作物理不带形而上学，历史上导致过糟糕的物理；装作它只是形而上学，则导致过糟糕的哲学。两者都最好松松地拿着。' } },
+  { en: { q: 'How does language switching work?',
+          a: 'All visible text is stored in two parallel dictionaries — English and Chinese — and re-rendered when you press EN or 中文. No reload, no server call, no external translation API.' },
+    zh: { q: '语言切换是怎么实现的？',
+          a: '所有可见文本都存放在两份并行字典里——英文与中文——按下 EN 或「中文」时即时重渲染。无需刷新、无需服务器、不调用任何外部翻译 API。' } },
+  { en: { q: 'What\'s the most surprising thing in the atlas?',
+          a: 'For most readers: that "ordinary matter" — the periodic-table chemistry of solids, liquids, gases — is actually the rare exception, both in temperature and in scale. Most of the universe is plasma; most of its mass-equivalent is dark.' },
+    zh: { q: '图谱中最令人惊讶的是什么？',
+          a: '对大多数读者：「寻常物质」——元素周期表化学的固液气——其实在温度与尺度两端都是罕见的例外。宇宙的大多数是等离子体；其质能的大多数是暗的。' } },
+  { en: { q: 'Are user actions tracked?',
+          a: 'Only an aggregate visit count goes to a tiny analytics endpoint shared across the Psyverse portfolio. No personal data, no cookies for identification, no per-user fingerprinting. Synthesizer inputs and outputs never leave your device.' },
+    zh: { q: '用户行为会被追踪吗？',
+          a: '仅有一项聚合访问量发往 Psyverse 共享的小型分析端点。无个人数据、无识别用 cookie、无逐用户指纹。合成器的输入与输出绝不会离开你的设备。' } }
+];
+
+/* ============================================================
+   STATE & RENDER
+   ============================================================ */
+let lang = 'en';
+let theme = 'dark';
+const synthSel = {};
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const t = k => I18N[lang][k] !== undefined ? I18N[lang][k] : (I18N.en[k] || k);
+
+function renderStaticI18n() {
+  document.documentElement.lang = lang === 'zh' ? 'zh' : 'en';
+  $$('[data-i18n]').forEach(el => { el.innerHTML = t(el.dataset.i18n); });
+  $$('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml || el.getAttribute('data-i18n-html')); });
+}
+
+function renderClassical() {
+  const grid = $('#classicalGrid'); grid.innerHTML = '';
+  STATES.forEach(s => {
+    const d = s[lang];
+    const card = document.createElement('article');
+    card.className = 'state-card';
+    card.style.setProperty('--sc', s.color);
+    const atomsHtml = s.atoms.map(a => `<span class="atom" style="left:${a.x}%;top:${a.y / 60 * 100}%"></span>`).join('');
+    card.innerHTML = `
+      <div class="badge">${d.badge}</div>
+      <h3>${d.t}</h3>
+      <div class="lattice">${atomsHtml}</div>
+      <p>${d.body}</p>
+      <div class="stats">
+        <div>${t('state.scale')}<strong>${d.tnum}</strong></div>
+        <div>${t('state.examples')}<strong>${d.exam}</strong></div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderPlasma() {
+  const grid = $('#plasmaGrid'); grid.innerHTML = '';
+  PLASMAS.forEach(p => {
+    const d = p[lang];
+    const card = document.createElement('article');
+    card.className = 'plasma-card';
+    card.innerHTML = `
+      <div class="label">${d.label}</div>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="stats">
+        <div><span>${t('plasma.scale')}</span><strong>${d.temp}</strong></div>
+        <div><span>density</span><strong>${d.density}</strong></div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderQuantum() {
+  const grid = $('#quantumGrid'); grid.innerHTML = '';
+  QMATTER.forEach(q => {
+    const d = q[lang];
+    const card = document.createElement('article');
+    card.className = 'qmatter-card';
+    card.innerHTML = `
+      <div class="tag">${d.tag}</div>
+      <h3>${d.t}</h3>
+      <div class="temp">T ≈ ${d.temp}</div>
+      <p>${d.body}</p>
+      <div class="insight">${d.insight}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderFB() {
+  const wrap = $('#fbTable'); wrap.innerHTML = '';
+  // Fermion column
+  const f = FB.fermion[lang];
+  const fc = document.createElement('div');
+  fc.className = 'fb-col fermion';
+  fc.innerHTML = `
+    <div class="head"><h3>${f.t}</h3><span class="spin">${f.spin}</span></div>
+    <p>${f.body}</p>
+    <div class="icon-row">
+      ${Array.from({length: 5}, (_, i) => `<span class="slot ${i < 3 ? 'taken' : ''}"></span>`).join('')}
+      <span class="stat-line">one per state</span>
+    </div>
+    <h4>${t('fb.statistics')}</h4>
+    <p style="margin: 0;">${f.stats}</p>
+    <h4>${t('fb.examples')}</h4>
+    <ul>${f.ex.map(x => `<li>${x}</li>`).join('')}</ul>
+    <h4>${t('fb.role')}</h4>
+    <ul>${f.role.map(x => `<li>${x}</li>`).join('')}</ul>
+  `;
+  wrap.appendChild(fc);
+  // Boson column
+  const b = FB.boson[lang];
+  const bc = document.createElement('div');
+  bc.className = 'fb-col boson';
+  bc.innerHTML = `
+    <div class="head"><h3>${b.t}</h3><span class="spin">${b.spin}</span></div>
+    <p>${b.body}</p>
+    <div class="icon-row">
+      <span class="slot boson-stack"></span>
+      <span class="stat-line">arbitrary number per state</span>
+    </div>
+    <h4>${t('fb.statistics')}</h4>
+    <p style="margin: 0;">${b.stats}</p>
+    <h4>${t('fb.examples')}</h4>
+    <ul>${b.ex.map(x => `<li>${x}</li>`).join('')}</ul>
+    <h4>${t('fb.role')}</h4>
+    <ul>${b.role.map(x => `<li>${x}</li>`).join('')}</ul>
+  `;
+  wrap.appendChild(bc);
+}
+
+function renderSM() {
+  const grid = $('#smGrid'); grid.innerHTML = '';
+  SM.forEach(p => {
+    const d = p[lang];
+    const cell = document.createElement('div');
+    cell.className = 'sm-cell ' + p.type + (p.full ? ' standalone' : '');
+    cell.innerHTML = `
+      <div class="symbol">${p.sym}</div>
+      <div class="name">${d.name}</div>
+      <div class="meta"><span>${p.mass}</span><span>${d.tag || (p.type === 'quark' ? (lang==='en'?'gen ' + p.gen : '第' + ['一','二','三'][p.gen-1] + '代') : (p.type === 'lepton' ? (lang==='en'?'gen ' + p.gen : '第' + ['一','二','三'][p.gen-1] + '代') : ''))}</span></div>
+    `;
+    grid.appendChild(cell);
+  });
+  $('#smNarrative').innerHTML = SM_NARRATIVE[lang];
+}
+
+function renderExotic() {
+  const grid = $('#exoticGrid'); grid.innerHTML = '';
+  EXOTIC.forEach(e => {
+    const d = e[lang];
+    const card = document.createElement('article');
+    card.className = 'exotic-card';
+    card.style.setProperty('--ec', e.color);
+    card.innerHTML = `
+      <div class="scale">${d.scale}</div>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="ext-meter">
+        <span>${t('exotic.density')} · <strong>${d.dens}</strong></span><br>
+        <span>${t('exotic.condition')} · <strong>${d.cond}</strong></span>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderSym() {
+  const grid = $('#symGrid'); grid.innerHTML = '';
+  SYM.forEach(s => {
+    const d = s[lang];
+    const card = document.createElement('article');
+    card.className = 'sym-card';
+    card.innerHTML = `
+      <h3>${d.t}</h3>
+      <div class="vis">
+        <div class="row">
+          <div style="font-family:var(--mono);font-size:9px;color:var(--ink-3);">${t('sym.before').toUpperCase()}</div>
+          <div style="font-family:var(--serif);font-style:italic;color:var(--ink-2);font-size:13px;">${d.before}</div>
+        </div>
+        <div class="arrow">→</div>
+        <div class="row">
+          <div style="font-family:var(--mono);font-size:9px;color:var(--cyan);">${t('sym.after').toUpperCase()}</div>
+          <div style="font-family:var(--serif);font-style:italic;color:var(--cyan-soft);font-size:13px;">${d.after}</div>
+        </div>
+      </div>
+      <p>${d.body}</p>
+      <div class="example">${t('sym.example').toUpperCase()} · ${d.ex}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderInfo() {
+  const grid = $('#infoGrid'); grid.innerHTML = '';
+  INFO.forEach(i => {
+    const d = i[lang];
+    const card = document.createElement('article');
+    card.className = 'info-card';
+    card.innerHTML = `
+      <div class="num">${d.num}</div>
+      <h3>${d.t}</h3>
+      <div class="formula">${d.formula}</div>
+      <p>${d.body}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderCosmo() {
+  const track = $('#cosmoTrack'); track.innerHTML = '';
+  COSMO.forEach(c => {
+    const d = c[lang];
+    const card = document.createElement('article');
+    card.className = 'cosmo-card';
+    card.style.setProperty('--cc', c.color);
+    card.innerHTML = `
+      <div class="when">${d.when}</div>
+      <span class="marker"></span>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="matter">${t('cosmo.matter')}: ${d.m}</div>
+    `;
+    track.appendChild(card);
+  });
+}
+
+function renderFuture() {
+  const grid = $('#futureGrid'); grid.innerHTML = '';
+  FUTURE.forEach(f => {
+    const d = f[lang];
+    const card = document.createElement('article');
+    card.className = 'future-card';
+    card.innerHTML = `
+      <div class="horizon">${t('future.horizon')} · ${d.horizon}</div>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="promise">${d.promise}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderSynth() {
+  const grid = $('#synthDims'); grid.innerHTML = '';
+  DIMS.forEach(dim => {
+    const block = document.createElement('div');
+    block.className = 'dim';
+    const opts = dim.options.map(o => `<button type="button" class="dim-opt${synthSel[dim.id] === o.id ? ' active' : ''}" data-dim="${dim.id}" data-val="${o.id}">${o[lang]}</button>`).join('');
+    block.innerHTML = `<h4>${dim[lang]}</h4><div class="dim-options">${opts}</div>`;
+    grid.appendChild(block);
+  });
+  grid.querySelectorAll('.dim-opt').forEach(b => {
+    b.addEventListener('click', () => {
+      const dim = b.dataset.dim, val = b.dataset.val;
+      synthSel[dim] = val;
+      grid.querySelectorAll(`.dim-opt[data-dim="${dim}"]`).forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+    });
+  });
+}
+
+function runSynth() {
+  const out = $('#synthOut');
+  const r = synthesize(synthSel, lang);
+  if (!r) {
+    out.innerHTML = `<p style="color: var(--cyan-soft); font-family: var(--serif); font-style: italic;">${t('sy.empty')}</p>`;
+    out.classList.add('shown');
+    return;
+  }
+  out.innerHTML = `
+    <h3>${t('sy.verdictHead')}</h3>
+    <p class="verdict">${r.verdict}</p>
+    <h4>${t('sy.summaryHead')}</h4>
+    <p class="summary">${r.summary}</p>
+    <div class="examples"><em>${t('sy.examplesHead')}</em>${r.examples.join(' · ')}</div>
+  `;
+  out.classList.add('shown');
+}
+
+function renderGloss() {
+  const grid = $('#glossGrid'); grid.innerHTML = '';
+  GLOSSARY.forEach(g => {
+    const d = g[lang];
+    const el = document.createElement('div');
+    el.className = 'gloss';
+    el.innerHTML = `<div class="term">${d.t}</div><p class="def">${d.d}</p>`;
+    grid.appendChild(el);
+  });
+}
+
+function renderFAQ() {
+  const list = $('#faqList'); list.innerHTML = '';
+  FAQS.forEach(f => {
+    const d = f[lang];
+    const det = document.createElement('details');
+    det.className = 'faq';
+    det.innerHTML = `<summary>${d.q}</summary><div class="ans">${d.a}</div>`;
+    list.appendChild(det);
+  });
+}
+
+/* Particle background */
+function startParticles() {
+  const c = document.getElementById('particles');
+  const ctx = c.getContext('2d');
+  let w, h, particles;
+  const colors = ['#5fefff', '#b58cff', '#ff5cd6', '#6dffb5', '#ffeb6e'];
+  const resize = () => {
+    w = c.width = innerWidth * devicePixelRatio;
+    h = c.height = innerHeight * devicePixelRatio;
+    c.style.width = innerWidth + 'px';
+    c.style.height = innerHeight + 'px';
+    const N = Math.min(80, Math.floor((w * h) / 50000));
+    particles = Array.from({ length: N }, () => ({
+      x: Math.random() * w, y: Math.random() * h,
+      vx: (Math.random() - 0.5) * 0.4, vy: (Math.random() - 0.5) * 0.4,
+      r: Math.random() * 1.4 + 0.4,
+      c: colors[Math.floor(Math.random() * colors.length)],
+      a: Math.random() * 0.5 + 0.3
+    }));
+  };
+  const draw = () => {
+    ctx.clearRect(0, 0, w, h);
+    for (const p of particles) {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0) p.x = w; else if (p.x > w) p.x = 0;
+      if (p.y < 0) p.y = h; else if (p.y > h) p.y = 0;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r * devicePixelRatio, 0, Math.PI * 2);
+      ctx.fillStyle = p.c;
+      ctx.globalAlpha = p.a;
+      ctx.shadowColor = p.c; ctx.shadowBlur = 8;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1; ctx.shadowBlur = 0;
+    requestAnimationFrame(draw);
+  };
+  resize(); requestAnimationFrame(draw);
+  addEventListener('resize', resize);
+}
+
+/* Scroll progress */
+function bindScroll() {
+  const bar = $('#progress');
+  const upd = () => {
+    const html = document.documentElement;
+    const pct = html.scrollTop / (html.scrollHeight - html.clientHeight) * 100;
+    bar.style.width = pct + '%';
+  };
+  addEventListener('scroll', upd, { passive: true });
+  upd();
+}
+
+/* Events */
+function bindEvents() {
+  $$('.lang-switch button').forEach(b => {
+    b.addEventListener('click', () => {
+      const nl = b.dataset.lang;
+      if (nl === lang) return;
+      lang = nl;
+      $$('.lang-switch button').forEach(x => {
+        const a = x.dataset.lang === lang;
+        x.classList.toggle('active', a);
+        x.setAttribute('aria-pressed', a ? 'true' : 'false');
+      });
+      renderAll();
+    });
+  });
+  $$('.theme-switch button').forEach(b => {
+    b.addEventListener('click', () => {
+      theme = b.dataset.theme;
+      document.body.classList.toggle('light', theme === 'light');
+      $$('.theme-switch button').forEach(x => x.classList.toggle('active', x.dataset.theme === theme));
+    });
+  });
+  $('#runSynth').addEventListener('click', runSynth);
+  $('#resetSynth').addEventListener('click', () => {
+    Object.keys(synthSel).forEach(k => delete synthSel[k]);
+    renderSynth();
+    $('#synthOut').classList.remove('shown');
+    $('#synthOut').innerHTML = '';
+  });
+}
+
+function renderAll() {
+  renderStaticI18n();
+  renderClassical();
+  renderPlasma();
+  renderQuantum();
+  renderFB();
+  renderSM();
+  renderExotic();
+  renderSym();
+  renderInfo();
+  renderCosmo();
+  renderFuture();
+  renderSynth();
+  renderGloss();
+  renderFAQ();
+}
+
+addEventListener('DOMContentLoaded', () => {
+  renderAll();
+  bindEvents();
+  bindScroll();
+  startParticles();
+});
+</script>
+</body>
+</html>
